@@ -1,0 +1,262 @@
+{
+  "kaggle_crop_recommendation_clean.csv": {
+    "clean_file": "kaggle_crop_recommendation_clean.csv",
+    "raw_rows": 2200,
+    "clean_rows": 2200,
+    "rows_removed": 0,
+    "columns": 8,
+    "total_nulls_remaining": 0,
+    "exact_duplicates_remaining": 0,
+    "actions": [
+      "Trimmed & lowercased crop labels",
+      "Validated NPK >= 0, 0 <= pH <= 14, 0 <= humidity <= 100, rainfall >= 0",
+      "Checked nulls and duplicates (0 removed)"
+    ]
+  },
+  "kaggle_india_crop_production_1997_2021_clean.csv": {
+    "clean_file": "kaggle_india_crop_production_1997_2021_clean.csv",
+    "raw_rows": 345407,
+    "clean_rows": 345374,
+    "rows_removed": 33,
+    "columns": 10,
+    "total_nulls_remaining": 9920,
+    "exact_duplicates_remaining": 0,
+    "actions": [
+      "Harmonized State names (fixed 'Laddakh' -> 'Ladakh', etc.)",
+      "Normalized ALL-CAPS District names to Title Case and fixed Crop spacing ('Rapeseed &Mustard' -> 'Rapeseed & Mustard')",
+      "Dropped 33 rows missing Crop, Season, or Area",
+      "Corrected 4,960 records where Yield was falsely recorded as 0.0 despite missing Production (set to NaN)"
+    ]
+  },
+  "github_india_district_crop_1997_2015_clean.csv": {
+    "clean_file": "github_india_district_crop_1997_2015_clean.csv",
+    "raw_rows": 34903,
+    "clean_rows": 34903,
+    "rows_removed": 0,
+    "columns": 48,
+    "total_nulls_remaining": 46,
+    "exact_duplicates_remaining": 0,
+    "actions": [
+      "Harmonized truncated/ALL-CAPS state names ('DADRA & NAGAR HAVE', 'ANDAMAN & NICOBAR', 'JAMMU & KASHMIR')",
+      "Converted sparse mixed-type 'soil_filled_from_nearest' (99.997% null) to clean boolean 'is_soil_imputed'",
+      "Fixed 'Rapeseed &Mustard' spacing across dominant_crop, top3_crops, crops_share_ge_10pct",
+      "Cast Dist_LGD to nullable integer Int64"
+    ]
+  },
+  "github_india_district_crop_compact_clean.csv": {
+    "clean_file": "github_india_district_crop_compact_clean.csv",
+    "raw_rows": 34903,
+    "clean_rows": 34903,
+    "rows_removed": 0,
+    "columns": 15,
+    "total_nulls_remaining": 0,
+    "exact_duplicates_remaining": 0,
+    "actions": [
+      "Harmonized state names and fixed 'Rapeseed &Mustard' spacing",
+      "Verified 0 nulls and 0 duplicates"
+    ]
+  },
+  "github_india_district_crop_long_1997_2015_clean.csv": {
+    "clean_file": "github_india_district_crop_long_1997_2015_clean.csv",
+    "raw_rows": 246091,
+    "clean_rows": 246091,
+    "rows_removed": 0,
+    "columns": 17,
+    "total_nulls_remaining": 7460,
+    "exact_duplicates_remaining": 0,
+    "actions": [
+      "Trimmed 7,283 untrimmed State_Name strings and harmonized state/district names",
+      "Fixed 'Rapeseed &Mustard' spacing and cast Dist_LGD to Int64",
+      "Imputed 19,653 missing area_share values deterministically from Area / district-year-season total Area"
+    ]
+  },
+  "github_india_district_soil_features_clean.csv": {
+    "clean_file": "github_india_district_soil_features_clean.csv",
+    "raw_rows": 735,
+    "clean_rows": 735,
+    "rows_removed": 0,
+    "columns": 25,
+    "total_nulls_remaining": 0,
+    "exact_duplicates_remaining": 0,
+    "actions": [
+      "Harmonized state names and renamed stname/dtname -> state_name/district_name",
+      "Replaced sparse mixed-type soil_filled_from_nearest with is_soil_imputed bool"
+    ]
+  },
+  "github_india_district_climate_features_clean.csv": {
+    "clean_file": "github_india_district_climate_features_clean.csv",
+    "raw_rows": 83220,
+    "clean_rows": 83220,
+    "rows_removed": 0,
+    "columns": 17,
+    "total_nulls_remaining": 0,
+    "exact_duplicates_remaining": 0,
+    "actions": [
+      "Trimmed keys/seasons and validated humidity/rainfall bounds"
+    ]
+  },
+  "github_india_district_crosswalk_clean.csv": {
+    "clean_file": "github_india_district_crosswalk_clean.csv",
+    "raw_rows": 652,
+    "clean_rows": 652,
+    "rows_removed": 0,
+    "columns": 8,
+    "total_nulls_remaining": 0,
+    "exact_duplicates_remaining": 0,
+    "actions": [
+      "Trimmed 32 untrimmed State_Name rows and collapsed multi-spaces in shp_dtname",
+      "Harmonized state/district names and cast Dist_LGD to Int64"
+    ]
+  },
+  "github_india_district_DATA_DICTIONARY_clean.csv": {
+    "clean_file": "github_india_district_DATA_DICTIONARY_clean.csv",
+    "raw_rows": 48,
+    "clean_rows": 48,
+    "rows_removed": 0,
+    "columns": 12,
+    "total_nulls_remaining": 24,
+    "exact_duplicates_remaining": 0,
+    "actions": [
+      "Cleaned whitespace and replaced '-' placeholder in unit with 'unitless'"
+    ]
+  },
+  "indianagri_facts_clean.csv": {
+    "clean_file": "indianagri_facts_clean.csv",
+    "raw_rows": 127164,
+    "clean_rows": 126876,
+    "rows_removed": 288,
+    "columns": 18,
+    "total_nulls_remaining": 0,
+    "exact_duplicates_remaining": 0,
+    "actions": [
+      "Deduplicated 288 duplicate fact_id entries across overlapping official tables",
+      "Harmonized state/UT names in region_name",
+      "Added standardized_value and standardized_unit columns (converting kha/lakh_ha -> ha and kt/lakh_t -> tonnes)"
+    ]
+  },
+  "indianagri_msp_prices_clean.csv": {
+    "clean_file": "indianagri_msp_prices_clean.csv",
+    "raw_rows": 139,
+    "clean_rows": 139,
+    "rows_removed": 0,
+    "columns": 18,
+    "total_nulls_remaining": 0,
+    "exact_duplicates_remaining": 0,
+    "actions": [
+      "Extracted dedicated clean MSP & Sugarcane FRP reference table (INR/quintal, 2021-22 to 2026-27)"
+    ]
+  },
+  "anuvaad_groundwater_clean.csv": {
+    "clean_file": "anuvaad_groundwater_clean.csv",
+    "raw_rows": 22020,
+    "clean_rows": 15586,
+    "rows_removed": 6434,
+    "columns": 13,
+    "total_nulls_remaining": 101797,
+    "exact_duplicates_remaining": 0,
+    "actions": [
+      "Replaced '-' placeholders with NaN and cast domain_level + all metrics to numeric",
+      "Removed 6,434 empty rows containing no groundwater measurements",
+      "Set 2 out-of-range (>100%) percentage entries to NaN",
+      "Dropped synthetic portal row id and harmonized state names"
+    ]
+  },
+  "anuvaad_rainfall_clean.csv": {
+    "clean_file": "anuvaad_rainfall_clean.csv",
+    "raw_rows": 31562,
+    "clean_rows": 22932,
+    "rows_removed": 8630,
+    "columns": 5,
+    "total_nulls_remaining": 18723,
+    "exact_duplicates_remaining": 0,
+    "actions": [
+      "Converted '-' placeholders to NaN and cast actual_rainfall/normal_rainfall to float64",
+      "Corrected 566 unrecorded 1970 actual_rainfall==0 sentinels to NaN",
+      "Removed 8,630 completely empty rainfall rows",
+      "Dropped synthetic portal row id and harmonized state names"
+    ]
+  },
+  "anuvaad_soilhealth_deficiency_clean.csv": {
+    "clean_file": "anuvaad_soilhealth_deficiency_clean.csv",
+    "raw_rows": 1461,
+    "clean_rows": 1358,
+    "rows_removed": 103,
+    "columns": 33,
+    "total_nulls_remaining": 970,
+    "exact_duplicates_remaining": 0,
+    "actions": [
+      "Cast string-encoded manganese/sulphur and all 30 nutrient columns to float64",
+      "Validated all percentage columns within [0, 100]",
+      "Dropped 103 all-empty rows and synthetic id"
+    ]
+  },
+  "anuvaad_agricultural_inputs_clean.csv": {
+    "clean_file": "anuvaad_agricultural_inputs_clean.csv",
+    "raw_rows": 360,
+    "clean_rows": 339,
+    "rows_removed": 21,
+    "columns": 11,
+    "total_nulls_remaining": 528,
+    "exact_duplicates_remaining": 0,
+    "actions": [
+      "Replaced placeholders with NaN and cast all string-encoded fertilizer/pesticide columns to float64",
+      "Dropped 21 rows with all fertilizer and pesticide metrics missing",
+      "Dropped synthetic id and harmonized state names"
+    ]
+  },
+  "anuvaad_land_use_statistics_clean.csv": {
+    "clean_file": "anuvaad_land_use_statistics_clean.csv",
+    "raw_rows": 3452,
+    "clean_rows": 3069,
+    "rows_removed": 383,
+    "columns": 22,
+    "total_nulls_remaining": 1170,
+    "exact_duplicates_remaining": 0,
+    "actions": [
+      "Set 277 impossible negative land-area entries to NaN (recomputed valid area_sown_more_than_once where possible)",
+      "Dropped 383 all-empty rows and synthetic id"
+    ]
+  },
+  "anuvaad_livestock_clean.csv": {
+    "clean_file": "anuvaad_livestock_clean.csv",
+    "raw_rows": 1279,
+    "clean_rows": 1200,
+    "rows_removed": 79,
+    "columns": 15,
+    "total_nulls_remaining": 6699,
+    "exact_duplicates_remaining": 0,
+    "actions": [
+      "Cast all 11 string-encoded population/milk/egg/meat columns to float64",
+      "Preserved state-level milk/egg/meat rows cleanly by adding geo_level ('state' vs 'district') and labeling missing district_name as 'All Districts (State Total)'",
+      "Dropped 79 all-empty rows and synthetic id"
+    ]
+  },
+  "rainfall_statewise_daily_imd_clean.csv": {
+    "clean_file": "rainfall_statewise_daily_imd_clean.csv",
+    "raw_rows": 3401,
+    "clean_rows": 3401,
+    "rows_removed": 0,
+    "columns": 22,
+    "total_nulls_remaining": 2465,
+    "exact_duplicates_remaining": 0,
+    "actions": [
+      "Fixed embedded newlines and header typos ('Monthly Acutual', 'Cumulative Departue Per') into clean snake_case",
+      "Stripped carriage returns (\\r) from Category and Window strings; parsed '%'-suffixed departures into float64",
+      "Separated 'COUNTRY : INDIA' and 'REGION : ...' aggregates via geo_level ('country', 'region', 'state_ut') and stripped '(UT)' suffixes with canonical state harmonization"
+    ]
+  },
+  "rainfall_districtwise_daily_imd_clean.csv": {
+    "clean_file": "rainfall_districtwise_daily_imd_clean.csv",
+    "raw_rows": 61831,
+    "clean_rows": 61831,
+    "rows_removed": 0,
+    "columns": 22,
+    "total_nulls_remaining": 2081,
+    "exact_duplicates_remaining": 0,
+    "actions": [
+      "Fixed embedded newlines and header typos ('Monthly Acutual', 'Cumulative Departue Per') into clean snake_case",
+      "Stripped carriage returns (\\r) from Monthly Window & Category cells; parsed '%'-suffixed departures into float64",
+      "Merged duplicate misspelled state names ('CHHATISGARH' -> 'Chhattisgarh', 'TAMILNADU' -> 'Tamil Nadu', 'NCT of DELHI' -> 'Delhi') and Title-Cased District names"
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "ckan_soil_health_card_nutrient_analysis_clean.csv": {
+    "clean_file": "ckan_soil_health_card_nutrient_analysis_clean.csv",
+    "raw_rows": 10853209,
+    "clean_rows": 10850234,
+    "rows_removed_by_consolidation": 2975,
+    "columns": 14,
+    "total_nulls_remaining": 0,
+    "actions": [
+      "Trimmed & normalized 87 untrimmed village_name entries",
+      "Harmonized 124,083 state_name entries ('Andaman And Nicobar Islands' -> 'Andaman and Nicobar Islands', 'Jammu And Kashmir' -> 'Jammu and Kashmir')",
+      "Standardized 1,122,664 nutrient_name entries ('Soil Ph' -> 'Soil pH')",
+      "Consolidated 5,884 split village batch rows sharing composite keys into 2,909 unique records by summing sample counts"
+    ]
+  },
+  "ckan_soil_health_card_district_summary.csv": {
+    "clean_file": "ckan_soil_health_card_district_summary.csv",
+    "raw_rows": 10853209,
+    "clean_rows": 40484,
+    "columns": 11,
+    "total_nulls_remaining": 826,
+    "actions": [
+      "Aggregated 10.85M village-level Soil Health Card rows to district x year x nutrient x level summary with sample_count, total_nutrient_samples, and pct_of_samples"
+    ]
+  }
+}

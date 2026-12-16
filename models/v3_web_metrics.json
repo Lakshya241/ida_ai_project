@@ -1,0 +1,93 @@
+{
+  "task1_crop_recommendation_v3": {
+    "static_weighted_voting_acc": 0.9939,
+    "static_weighted_voting_f1": 0.9939,
+    "et_rl_overall_acc": 0.9955,
+    "et_rl_batch_accs": [
+      0.9909,
+      0.9909,
+      1.0,
+      1.0,
+      0.9909,
+      1.0
+    ]
+  },
+  "task2_india_district_crop_v3": {
+    "district_grouped_70_30": {
+      "v1_unfused_rf_acc": 0.7073,
+      "v3_fused_acc": 0.6795,
+      "v3_fused_macro_f1": 0.4293,
+      "v3_fused_top3_acc": 0.9132
+    },
+    "chronological_rl_2010_2015": {
+      "v1_static_rf_acc": 0.755,
+      "v1_rl_rf_acc": 0.763,
+      "v3_static_et_acc": 0.7617,
+      "v3_rl_ensemble_acc": 0.7717,
+      "v3_rl_ensemble_f1": 0.6163,
+      "v3_rl_ensemble_top3": 0.9417,
+      "yearly_progression": {
+        "2010": {
+          "n": 1936,
+          "accuracy": 0.7758,
+          "top3_accuracy": 0.9561
+        },
+        "2011": {
+          "n": 1845,
+          "accuracy": 0.7821,
+          "top3_accuracy": 0.9409
+        },
+        "2012": {
+          "n": 1828,
+          "accuracy": 0.7839,
+          "top3_accuracy": 0.9502
+        },
+        "2013": {
+          "n": 1734,
+          "accuracy": 0.7722,
+          "top3_accuracy": 0.9273
+        },
+        "2014": {
+          "n": 1528,
+          "accuracy": 0.7421,
+          "top3_accuracy": 0.928
+        },
+        "2015": {
+          "n": 97,
+          "accuracy": 0.7216,
+          "top3_accuracy": 0.9794
+        }
+      }
+    }
+  },
+  "task3_web_fused_yield_production_v3": {
+    "yield_unfiltered_exact_98100_test": {
+      "v1_unfused_rf_r2": 0.5182,
+      "v2_local_hgb_r2": 0.5927,
+      "v3_web_fused_hgb_r2": 0.5808,
+      "v3_web_fused_stack_r2": 0.5924,
+      "v3_web_fused_stack_mae": 1.0518,
+      "v3_log1p_mae": 0.9221
+    },
+    "yield_unit_hygiene_test": {
+      "rows_kept": 98087,
+      "extreme_unit_corruptions_removed": 13,
+      "v3_hygiene_stack_r2": 0.8122,
+      "v3_hygiene_hgb_r2": 0.7885,
+      "v3_hygiene_mae": 0.9951,
+      "v3_hygiene_rmse": 5.3067
+    },
+    "conformal_90_observed_coverage": 0.9003,
+    "conformal_median_width_t_ha": 1.0457,
+    "production_tonnes_v3_rl_r2": 0.9755,
+    "production_tonnes_v3_batch_r2s": [
+      0.9664,
+      0.968,
+      0.9682,
+      0.9866,
+      0.982
+    ],
+    "production_tonnes_v3_mae": 6326.39
+  },
+  "elapsed_seconds": 841.4
+}

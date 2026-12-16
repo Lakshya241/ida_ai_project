@@ -1,0 +1,19 @@
+# Secrets (NEVER commit)
+.env
+.env.*
+!.env.example
+
+# Python / Node caches
+__pycache__/
+*.pyc
+frontend/node_modules/
+
+# Local IDE / unrelated coursework files
+.agents/
+experiment/
+experiment.zip
+
+# Raw source downloads & files exceeding GitHub's 100 MB per-file limit
+raw data/
+clean data/ckan_soil_health_card_nutrient_analysis_clean.csv
+models/india_production_rl_bundle.joblib

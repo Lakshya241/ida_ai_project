@@ -1,0 +1,191 @@
+[
+  {
+    "file": "anuvaad_agricultural_inputs_clean.csv",
+    "rows": 339,
+    "cols": 11,
+    "size_bytes": 21378,
+    "nulls": 528,
+    "duplicates": 0,
+    "status": "PASS"
+  },
+  {
+    "file": "anuvaad_groundwater_clean.csv",
+    "rows": 15586,
+    "cols": 13,
+    "size_bytes": 793040,
+    "nulls": 101797,
+    "duplicates": 0,
+    "status": "PASS"
+  },
+  {
+    "file": "anuvaad_land_use_statistics_clean.csv",
+    "rows": 3069,
+    "cols": 22,
+    "size_bytes": 417172,
+    "nulls": 1170,
+    "duplicates": 0,
+    "status": "PASS"
+  },
+  {
+    "file": "anuvaad_livestock_clean.csv",
+    "rows": 1200,
+    "cols": 15,
+    "size_bytes": 96693,
+    "nulls": 6699,
+    "duplicates": 0,
+    "status": "PASS"
+  },
+  {
+    "file": "anuvaad_rainfall_clean.csv",
+    "rows": 22932,
+    "cols": 5,
+    "size_bytes": 807174,
+    "nulls": 18723,
+    "duplicates": 0,
+    "status": "PASS"
+  },
+  {
+    "file": "anuvaad_soilhealth_deficiency_clean.csv",
+    "rows": 1358,
+    "cols": 33,
+    "size_bytes": 252313,
+    "nulls": 970,
+    "duplicates": 0,
+    "status": "PASS"
+  },
+  {
+    "file": "ckan_soil_health_card_district_summary.csv",
+    "rows": 40484,
+    "cols": 11,
+    "size_bytes": 3498531,
+    "nulls": 826,
+    "duplicates": 0,
+    "status": "PASS"
+  },
+  {
+    "file": "ckan_soil_health_card_nutrient_analysis_clean.csv",
+    "rows": 10850234,
+    "cols": 14,
+    "size_bytes": 1107386226,
+    "nulls": 0,
+    "duplicates": 0,
+    "status": "PASS"
+  },
+  {
+    "file": "github_india_district_climate_features_clean.csv",
+    "rows": 83220,
+    "cols": 17,
+    "size_bytes": 17270966,
+    "nulls": 0,
+    "duplicates": 0,
+    "status": "PASS"
+  },
+  {
+    "file": "github_india_district_crop_1997_2015_clean.csv",
+    "rows": 34903,
+    "cols": 48,
+    "size_bytes": 23904218,
+    "nulls": 46,
+    "duplicates": 0,
+    "status": "PASS"
+  },
+  {
+    "file": "github_india_district_crop_compact_clean.csv",
+    "rows": 34903,
+    "cols": 15,
+    "size_bytes": 6691793,
+    "nulls": 0,
+    "duplicates": 0,
+    "status": "PASS"
+  },
+  {
+    "file": "github_india_district_crop_long_1997_2015_clean.csv",
+    "rows": 246091,
+    "cols": 17,
+    "size_bytes": 34491621,
+    "nulls": 7460,
+    "duplicates": 0,
+    "status": "PASS"
+  },
+  {
+    "file": "github_india_district_crosswalk_clean.csv",
+    "rows": 652,
+    "cols": 8,
+    "size_bytes": 38158,
+    "nulls": 0,
+    "duplicates": 0,
+    "status": "PASS"
+  },
+  {
+    "file": "github_india_district_DATA_DICTIONARY_clean.csv",
+    "rows": 48,
+    "cols": 12,
+    "size_bytes": 7227,
+    "nulls": 24,
+    "duplicates": 0,
+    "status": "PASS"
+  },
+  {
+    "file": "github_india_district_soil_features_clean.csv",
+    "rows": 735,
+    "cols": 25,
+    "size_bytes": 297536,
+    "nulls": 0,
+    "duplicates": 0,
+    "status": "PASS"
+  },
+  {
+    "file": "indianagri_facts_clean.csv",
+    "rows": 126876,
+    "cols": 18,
+    "size_bytes": 33349568,
+    "nulls": 0,
+    "duplicates": 0,
+    "status": "PASS"
+  },
+  {
+    "file": "indianagri_msp_prices_clean.csv",
+    "rows": 139,
+    "cols": 18,
+    "size_bytes": 32025,
+    "nulls": 0,
+    "duplicates": 0,
+    "status": "PASS"
+  },
+  {
+    "file": "kaggle_crop_recommendation_clean.csv",
+    "rows": 2200,
+    "cols": 8,
+    "size_bytes": 149972,
+    "nulls": 0,
+    "duplicates": 0,
+    "status": "PASS"
+  },
+  {
+    "file": "kaggle_india_crop_production_1997_2021_clean.csv",
+    "rows": 345374,
+    "cols": 10,
+    "size_bytes": 30918773,
+    "nulls": 9920,
+    "duplicates": 0,
+    "status": "PASS"
+  },
+  {
+    "file": "rainfall_districtwise_daily_imd_clean.csv",
+    "rows": 61831,
+    "cols": 22,
+    "size_bytes": 10026055,
+    "nulls": 2081,
+    "duplicates": 0,
+    "status": "PASS"
+  },
+  {
+    "file": "rainfall_statewise_daily_imd_clean.csv",
+    "rows": 3401,
+    "cols": 22,
+    "size_bytes": 597311,
+    "nulls": 2465,
+    "duplicates": 0,
+    "status": "PASS"
+  }
+]

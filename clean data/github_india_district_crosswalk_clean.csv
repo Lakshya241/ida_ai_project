@@ -1,0 +1,653 @@
+State_Name,District_Name,shp_stname,shp_dtname,stcode11,dtcode11,Dist_LGD,match_method
+Andaman and Nicobar Islands,Nicobars,Andaman and Nicobar Islands,Nicobars,35,638,603,exact
+Andaman and Nicobar Islands,North And Middle Andaman,Andaman and Nicobar Islands,North & Middle Andaman,35,639,632,fuzzy
+Andaman and Nicobar Islands,South Andamans,Andaman and Nicobar Islands,South Andaman,35,640,602,fuzzy
+Andhra Pradesh,Anantapur,Andhra Pradesh,Anantapur,28,553,502,exact
+Andhra Pradesh,Chittoor,Andhra Pradesh,Chittoor,28,554,503,exact
+Andhra Pradesh,East Godavari,Andhra Pradesh,East Godavari,28,545,505,exact
+Andhra Pradesh,Guntur,Andhra Pradesh,Guntur,28,548,506,exact
+Andhra Pradesh,Kadapa,Andhra Pradesh,Y.S.R.,28,551,504,manual
+Andhra Pradesh,Krishna,Andhra Pradesh,Krishna,28,547,510,exact
+Andhra Pradesh,Kurnool,Andhra Pradesh,Kurnool,28,552,511,exact
+Andhra Pradesh,Prakasam,Andhra Pradesh,Prakasam,28,549,517,exact
+Andhra Pradesh,Spsr Nellore,Andhra Pradesh,Sri Potti Sriramulu Nell*,28,550,515,manual
+Andhra Pradesh,Srikakulam,Andhra Pradesh,Srikakulam,28,542,519,exact
+Andhra Pradesh,Visakhapatanam,Andhra Pradesh,Visakhapatnam,28,544,520,fuzzy
+Andhra Pradesh,Vizianagaram,Andhra Pradesh,Vizianagaram,28,543,521,exact
+Andhra Pradesh,West Godavari,Andhra Pradesh,West Godavari,28,546,523,exact
+Arunachal Pradesh,Anjaw,Arunachal Pradesh,Anjaw,12,260,628,exact
+Arunachal Pradesh,Changlang,Arunachal Pradesh,Changlang,12,253,229,exact
+Arunachal Pradesh,Dibang Valley,Arunachal Pradesh,Upper Dibang Valley,12,257,230,fuzzy
+Arunachal Pradesh,East Kameng,Arunachal Pradesh,East Kameng,12,247,231,exact
+Arunachal Pradesh,East Siang,Arunachal Pradesh,East Siang,12,251,232,exact
+Arunachal Pradesh,Kurung Kumey,Arunachal Pradesh,Kurung Kumey,12,256,233,exact
+Arunachal Pradesh,Lohit,Arunachal Pradesh,Lohit,12,259,234,exact
+Arunachal Pradesh,Longding,Arunachal Pradesh,Longding,12,761,666,exact
+Arunachal Pradesh,Lower Dibang Valley,Arunachal Pradesh,Lower Dibang Valley,12,258,235,exact
+Arunachal Pradesh,Lower Subansiri,Arunachal Pradesh,Lower Subansiri,12,255,236,exact
+Arunachal Pradesh,Namsai,Arunachal Pradesh,Namsai,12,762,678,exact
+Arunachal Pradesh,Papum Pare,Arunachal Pradesh,Papum Pare,12,248,237,exact
+Arunachal Pradesh,Tawang,Arunachal Pradesh,Tawang,12,245,238,exact
+Arunachal Pradesh,Tirap,Arunachal Pradesh,Tirap,12,254,239,exact
+Arunachal Pradesh,Upper Siang,Arunachal Pradesh,Upper Siang,12,252,240,exact
+Arunachal Pradesh,Upper Subansiri,Arunachal Pradesh,Upper Subansiri,12,249,241,exact
+Arunachal Pradesh,West Kameng,Arunachal Pradesh,West Kameng,12,246,242,exact
+Arunachal Pradesh,West Siang,Arunachal Pradesh,West Siang,12,250,243,exact
+Assam,Baksa,Assam,Baksa,18,324,616,exact
+Assam,Barpeta,Assam,Barpeta,18,303,280,exact
+Assam,Bongaigaon,Assam,Bongaigaon,18,319,281,exact
+Assam,Cachar,Assam,Cachar,18,316,282,exact
+Assam,Chirang,Assam,Chirang,18,320,612,exact
+Assam,Darrang,Assam,Darrang,18,325,283,exact
+Assam,Dhemaji,Assam,Dhemaji,18,308,284,exact
+Assam,Dhubri,Assam,Dhubri,18,301,285,exact
+Assam,Dibrugarh,Assam,Dibrugarh,18,310,286,exact
+Assam,Dima Hasao,Assam,Dima Hasao,18,315,299,exact
+Assam,Goalpara,Assam,Goalpara,18,302,287,exact
+Assam,Golaghat,Assam,Golaghat,18,313,288,exact
+Assam,Hailakandi,Assam,Hailakandi,18,318,289,exact
+Assam,Jorhat,Assam,Jorhat,18,312,290,exact
+Assam,Kamrup,Assam,Kamrup,18,321,291,exact
+Assam,Kamrup Metro,Assam,Kamrup Metropolitan,18,322,618,fuzzy
+Assam,Karbi Anglong,Assam,Karbi Anglong,18,314,292,exact
+Assam,Karimganj,Assam,Karimganj,18,317,293,exact
+Assam,Kokrajhar,Assam,Kokrajhar,18,300,294,exact
+Assam,Lakhimpur,Assam,Lakhimpur,18,307,295,exact
+Assam,Marigaon,Assam,Morigaon,18,304,296,fuzzy
+Assam,Nagaon,Assam,Nagaon,18,305,297,exact
+Assam,Nalbari,Assam,Nalbari,18,323,298,exact
+Assam,Sivasagar,Assam,Sivasagar,18,311,300,exact
+Assam,Sonitpur,Assam,Sonitpur,18,306,301,exact
+Assam,Tinsukia,Assam,Tinsukia,18,309,302,exact
+Assam,Udalguri,Assam,Udalguri,18,326,617,exact
+Bihar,Araria,Bihar,Araria,10,209,188,exact
+Bihar,Arwal,Bihar,Arwal,10,240,611,exact
+Bihar,Aurangabad,Bihar,Aurangabad,10,235,189,exact
+Bihar,Banka,Bihar,Banka,10,225,190,exact
+Bihar,Begusarai,Bihar,Begusarai,10,222,191,exact
+Bihar,Bhagalpur,Bihar,Bhagalpur,10,224,192,exact
+Bihar,Bhojpur,Bihar,Bhojpur,10,231,193,exact
+Bihar,Buxar,Bihar,Buxar,10,232,194,exact
+Bihar,Darbhanga,Bihar,Darbhanga,10,215,195,exact
+Bihar,Gaya,Bihar,Gaya,10,236,196,exact
+Bihar,Gopalganj,Bihar,Gopalganj,10,217,197,exact
+Bihar,Jamui,Bihar,Jamui,10,238,198,exact
+Bihar,Jehanabad,Bihar,Jehanabad,10,239,199,exact
+Bihar,Kaimur (Bhabua),Bihar,Kaimur (bhabua),10,233,200,exact
+Bihar,Katihar,Bihar,Katihar,10,212,201,exact
+Bihar,Khagaria,Bihar,Khagaria,10,223,202,exact
+Bihar,Kishanganj,Bihar,Kishanganj,10,210,203,exact
+Bihar,Lakhisarai,Bihar,Lakhisarai,10,227,204,exact
+Bihar,Madhepura,Bihar,Madhepura,10,213,205,exact
+Bihar,Madhubani,Bihar,Madhubani,10,207,206,exact
+Bihar,Munger,Bihar,Munger,10,226,207,exact
+Bihar,Muzaffarpur,Bihar,Muzaffarpur,10,216,208,exact
+Bihar,Nalanda,Bihar,Nalanda,10,229,209,exact
+Bihar,Nawada,Bihar,Nawada,10,237,210,exact
+Bihar,Pashchim Champaran,Bihar,Pashchim Champaran,10,203,211,exact
+Bihar,Patna,Bihar,Patna,10,230,212,exact
+Bihar,Purbi Champaran,Bihar,Purba Champaran,10,204,213,fuzzy
+Bihar,Purnia,Bihar,Purnia,10,211,214,exact
+Bihar,Rohtas,Bihar,Rohtas,10,234,215,exact
+Bihar,Saharsa,Bihar,Saharsa,10,214,216,exact
+Bihar,Samastipur,Bihar,Samastipur,10,221,217,exact
+Bihar,Saran,Bihar,Saran,10,219,218,exact
+Bihar,Sheikhpura,Bihar,Sheikhpura,10,228,219,exact
+Bihar,Sheohar,Bihar,Sheohar,10,205,220,exact
+Bihar,Sitamarhi,Bihar,Sitamarhi,10,206,221,exact
+Bihar,Siwan,Bihar,Siwan,10,218,222,exact
+Bihar,Supaul,Bihar,Supaul,10,208,223,exact
+Bihar,Vaishali,Bihar,Vaishali,10,220,224,exact
+Chandigarh,Chandigarh,Chandigarh,Chandigarh,4,55,44,exact
+Chhattisgarh,Balod,Chhattisgarh,Balod,22,719,646,exact
+Chhattisgarh,Baloda Bazar,Chhattisgarh,Baloda Bazar,22,721,644,exact
+Chhattisgarh,Balrampur,Chhattisgarh,Balrampur,22,716,649,exact
+Chhattisgarh,Bastar,Chhattisgarh,Bastar,22,414,374,exact
+Chhattisgarh,Bemetara,Chhattisgarh,Bametara,22,718,650,fuzzy
+Chhattisgarh,Bijapur,Chhattisgarh,Bijapur,22,417,636,exact
+Chhattisgarh,Bilaspur,Chhattisgarh,Bilaspur,22,406,375,exact
+Chhattisgarh,Dantewada,Chhattisgarh,Dakshin Bastar Dantewada,22,416,376,manual
+Chhattisgarh,Dhamtari,Chhattisgarh,Dhamtari,22,412,377,exact
+Chhattisgarh,Durg,Chhattisgarh,Durg,22,409,378,exact
+Chhattisgarh,Gariyaband,Chhattisgarh,Gariaband,22,720,645,fuzzy
+Chhattisgarh,Janjgir-Champa,Chhattisgarh,Janjgir - Champa,22,405,379,exact
+Chhattisgarh,Jashpur,Chhattisgarh,Jashpur,22,402,380,exact
+Chhattisgarh,Kabirdham,Chhattisgarh,Kabeerdham,22,407,382,fuzzy
+Chhattisgarh,Kanker,Chhattisgarh,Uttar Bastar Kanker,22,413,381,manual
+Chhattisgarh,Kondagaon,Chhattisgarh,Kondagaon,22,722,643,exact
+Chhattisgarh,Korba,Chhattisgarh,Korba,22,404,383,exact
+Chhattisgarh,Korea,Chhattisgarh,Koriya,22,400,384,manual
+Chhattisgarh,Mahasamund,Chhattisgarh,Mahasamund,22,411,385,exact
+Chhattisgarh,Mungeli,Chhattisgarh,Mungeli,22,717,647,exact
+Chhattisgarh,Narayanpur,Chhattisgarh,Narayanpur,22,415,637,exact
+Chhattisgarh,Raigarh,Chhattisgarh,Raigarh,22,403,386,exact
+Chhattisgarh,Raipur,Chhattisgarh,Raipur,22,410,387,exact
+Chhattisgarh,Rajnandgaon,Chhattisgarh,Rajnandgaon,22,408,388,exact
+Chhattisgarh,Sukma,Chhattisgarh,Sukma,22,723,642,exact
+Chhattisgarh,Surajpur,Chhattisgarh,Surajpur,22,715,648,exact
+Chhattisgarh,Surguja,Chhattisgarh,Surguja,22,401,389,exact
+Dadra and Nagar Haveli,Dadra And Nagar Haveli,Dadra and Nagar Haveli,Dadra & Nagar Haveli,26,496,465,fuzzy
+Goa,North Goa,Goa,North Goa,30,585,551,exact
+Goa,South Goa,Goa,South Goa,30,586,552,exact
+Gujarat,Ahmadabad,Gujarat,Ahmadabad,24,474,438,manual
+Gujarat,Amreli,Gujarat,Amreli,24,480,439,exact
+Gujarat,Anand,Gujarat,Anand,24,482,440,exact
+Gujarat,Banas Kantha,Gujarat,Banas Kantha,24,469,441,exact
+Gujarat,Bharuch,Gujarat,Bharuch,24,488,442,exact
+Gujarat,Bhavnagar,Gujarat,Bhavnagar,24,481,443,exact
+Gujarat,Dang,Gujarat,The Dangs,24,489,444,manual
+Gujarat,Dohad,Gujarat,Dohad,24,485,445,exact
+Gujarat,Gandhinagar,Gujarat,Gandhinagar,24,473,446,exact
+Gujarat,Jamnagar,Gujarat,Jamnagar,24,477,447,exact
+Gujarat,Junagadh,Gujarat,Junagadh,24,479,448,exact
+Gujarat,Kachchh,Gujarat,Kachchh,24,468,449,exact
+Gujarat,Kheda,Gujarat,Kheda,24,483,450,exact
+Gujarat,Mahesana,Gujarat,Mahesana,24,471,451,exact
+Gujarat,Narmada,Gujarat,Narmada,24,487,452,exact
+Gujarat,Navsari,Gujarat,Navsari,24,490,453,exact
+Gujarat,Panch Mahals,Gujarat,Panch Mahals,24,484,454,exact
+Gujarat,Patan,Gujarat,Patan,24,470,455,exact
+Gujarat,Porbandar,Gujarat,Porbandar,24,478,456,exact
+Gujarat,Rajkot,Gujarat,Rajkot,24,476,457,exact
+Gujarat,Sabar Kantha,Gujarat,Sabar Kantha,24,472,458,exact
+Gujarat,Surat,Gujarat,Surat,24,492,459,exact
+Gujarat,Surendranagar,Gujarat,Surendranagar,24,475,460,exact
+Gujarat,Tapi,Gujarat,Tapi,24,493,641,exact
+Gujarat,Vadodara,Gujarat,Vadodara,24,486,461,exact
+Gujarat,Valsad,Gujarat,Valsad,24,491,462,exact
+Haryana,Ambala,Haryana,Ambala,6,70,58,exact
+Haryana,Bhiwani,Haryana,Bhiwani,6,81,59,exact
+Haryana,Faridabad,Haryana,Faridabad,6,88,60,exact
+Haryana,Fatehabad,Haryana,Fatehabad,6,78,61,exact
+Haryana,Gurgaon,Haryana,Gurugram,6,86,62,manual
+Haryana,Hisar,Haryana,Hisar,6,80,63,exact
+Haryana,Jhajjar,Haryana,Jhajjar,6,83,64,exact
+Haryana,Jind,Haryana,Jind,6,77,65,exact
+Haryana,Kaithal,Haryana,Kaithal,6,73,66,exact
+Haryana,Karnal,Haryana,Karnal,6,74,67,exact
+Haryana,Kurukshetra,Haryana,Kurukshetra,6,72,68,exact
+Haryana,Mahendragarh,Haryana,Mahendragarh,6,84,69,exact
+Haryana,Mewat,Haryana,Nuh,6,87,604,manual
+Haryana,Palwal,Haryana,Palwal,6,89,619,exact
+Haryana,Panchkula,Haryana,Panchkula,6,69,70,exact
+Haryana,Panipat,Haryana,Panipat,6,75,71,exact
+Haryana,Rewari,Haryana,Rewari,6,85,72,exact
+Haryana,Rohtak,Haryana,Rohtak,6,82,73,exact
+Haryana,Sirsa,Haryana,Sirsa,6,79,74,exact
+Haryana,Sonipat,Haryana,Sonipat,6,76,75,exact
+Haryana,Yamunanagar,Haryana,Yamunanagar,6,71,76,exact
+Himachal Pradesh,Bilaspur,Himachal Pradesh,Bilaspur,2,30,15,exact
+Himachal Pradesh,Chamba,Himachal Pradesh,Chamba,2,23,16,exact
+Himachal Pradesh,Hamirpur,Himachal Pradesh,Hamirpur,2,28,17,exact
+Himachal Pradesh,Kangra,Himachal Pradesh,Kangra,2,24,18,exact
+Himachal Pradesh,Kinnaur,Himachal Pradesh,Kinnaur,2,34,19,exact
+Himachal Pradesh,Kullu,Himachal Pradesh,Kullu,2,26,20,exact
+Himachal Pradesh,Lahul And Spiti,Himachal Pradesh,Lahul & Spiti,2,25,21,fuzzy
+Himachal Pradesh,Mandi,Himachal Pradesh,Mandi,2,27,22,exact
+Himachal Pradesh,Shimla,Himachal Pradesh,Shimla,2,33,23,exact
+Himachal Pradesh,Sirmaur,Himachal Pradesh,Sirmaur,2,32,24,exact
+Himachal Pradesh,Solan,Himachal Pradesh,Solan,2,31,25,exact
+Himachal Pradesh,Una,Himachal Pradesh,Una,2,29,26,exact
+Jammu and Kashmir,Anantnag,Jammu and Kashmir,Anantnag,1,14,1,exact
+Jammu and Kashmir,Badgam,Jammu and Kashmir,Badgam,1,2,2,exact
+Jammu and Kashmir,Bandipora,Jammu and Kashmir,Bandipore,1,9,623,fuzzy
+Jammu and Kashmir,Baramulla,Jammu and Kashmir,Baramula,1,8,3,fuzzy
+Jammu and Kashmir,Doda,Jammu and Kashmir,Doda,1,16,4,exact
+Jammu and Kashmir,Ganderbal,Jammu and Kashmir,Ganderbal,1,11,626,exact
+Jammu and Kashmir,Jammu,Jammu and Kashmir,Jammu,1,21,5,exact
+Jammu and Kashmir,Kargil,Ladakh,Kargil,37,4,6,manual
+Jammu and Kashmir,Kathua,Jammu and Kashmir,Kathua,1,7,7,exact
+Jammu and Kashmir,Kishtwar,Jammu and Kashmir,Kishtwar,1,18,620,exact
+Jammu and Kashmir,Kulgam,Jammu and Kashmir,Kulgam,1,15,622,exact
+Jammu and Kashmir,Kupwara,Jammu and Kashmir,Kupwara,1,1,8,exact
+Jammu and Kashmir,Leh Ladakh,Ladakh,Leh,37,3,9,manual
+Jammu and Kashmir,Poonch,Jammu and Kashmir,Punch,1,5,10,manual
+Jammu and Kashmir,Pulwama,Jammu and Kashmir,Pulwama,1,12,11,exact
+Jammu and Kashmir,Rajauri,Jammu and Kashmir,Rajouri,1,6,12,fuzzy
+Jammu and Kashmir,Ramban,Jammu and Kashmir,Ramban,1,17,621,exact
+Jammu and Kashmir,Reasi,Jammu and Kashmir,Reasi,1,20,627,exact
+Jammu and Kashmir,Samba,Jammu and Kashmir,Samba,1,22,624,exact
+Jammu and Kashmir,Shopian,Jammu and Kashmir,Shupiyan,1,13,625,fuzzy
+Jammu and Kashmir,Srinagar,Jammu and Kashmir,Srinagar,1,10,13,exact
+Jammu and Kashmir,Udhampur,Jammu and Kashmir,Udhampur,1,19,14,exact
+Jharkhand,Bokaro,Jharkhand,Bokaro,20,355,322,exact
+Jharkhand,Chatra,Jharkhand,Chatra,20,347,323,exact
+Jharkhand,Deoghar,Jharkhand,Deoghar,20,350,324,exact
+Jharkhand,Dhanbad,Jharkhand,Dhanbad,20,354,325,exact
+Jharkhand,Dumka,Jharkhand,Dumka,20,362,326,exact
+Jharkhand,East Singhbum,Jharkhand,Purbi Singhbhum,20,357,327,manual
+Jharkhand,Garhwa,Jharkhand,Garhwa,20,346,328,exact
+Jharkhand,Giridih,Jharkhand,Giridih,20,349,329,exact
+Jharkhand,Godda,Jharkhand,Godda,20,351,330,exact
+Jharkhand,Gumla,Jharkhand,Gumla,20,366,331,exact
+Jharkhand,Hazaribagh,Jharkhand,Hazaribagh,20,360,332,exact
+Jharkhand,Jamtara,Jharkhand,Jamtara,20,363,333,exact
+Jharkhand,Khunti,Jharkhand,Khunti,20,365,606,exact
+Jharkhand,Koderma,Jharkhand,Kodarma,20,348,334,fuzzy
+Jharkhand,Latehar,Jharkhand,Latehar,20,359,335,exact
+Jharkhand,Lohardaga,Jharkhand,Lohardaga,20,356,336,exact
+Jharkhand,Pakur,Jharkhand,Pakur,20,353,337,exact
+Jharkhand,Palamu,Jharkhand,Palamu,20,358,338,exact
+Jharkhand,Ramgarh,Jharkhand,Ramgarh,20,361,607,exact
+Jharkhand,Ranchi,Jharkhand,Ranchi,20,364,339,exact
+Jharkhand,Sahebganj,Jharkhand,Sahibganj,20,352,340,fuzzy
+Jharkhand,Saraikela Kharsawan,Jharkhand,Saraikela-kharsawan,20,369,341,exact
+Jharkhand,Simdega,Jharkhand,Simdega,20,367,342,exact
+Jharkhand,West Singhbhum,Jharkhand,Pashchimi Singhbhum,20,368,343,manual
+Karnataka,Bagalkot,Karnataka,Bagalkote,29,556,524,fuzzy
+Karnataka,Bangalore Rural,Karnataka,Bengaluru Rural,29,583,526,fuzzy
+Karnataka,Belgaum,Karnataka,Belagavi,29,555,527,manual
+Karnataka,Bellary,Karnataka,Ballari,29,565,528,manual
+Karnataka,Bengaluru Urban,Karnataka,Bangalore,29,572,525,manual
+Karnataka,Bidar,Karnataka,Bidar,29,558,529,exact
+Karnataka,Bijapur,Karnataka,Vijayapura,29,557,530,manual
+Karnataka,Chamarajanagar,Karnataka,Chamarajanagara,29,578,531,fuzzy
+Karnataka,Chikballapur,Karnataka,Chikkaballapura,29,582,630,fuzzy
+Karnataka,Chikmagalur,Karnataka,Chikkamagaluru,29,570,532,fuzzy
+Karnataka,Chitradurga,Karnataka,Chitradurga,29,566,533,exact
+Karnataka,Dakshin Kannad,Karnataka,Dakshina Kannada,29,575,534,fuzzy
+Karnataka,Davangere,Karnataka,Davanagere,29,567,535,fuzzy
+Karnataka,Dharwad,Karnataka,Dharwad,29,562,536,exact
+Karnataka,Gadag,Karnataka,Gadag,29,561,537,exact
+Karnataka,Gulbarga,Karnataka,Kalaburagi,29,579,538,manual
+Karnataka,Hassan,Karnataka,Hassan,29,574,539,exact
+Karnataka,Haveri,Karnataka,Haveri,29,564,540,exact
+Karnataka,Kodagu,Karnataka,Kodagu,29,576,541,exact
+Karnataka,Kolar,Karnataka,Kolar,29,581,542,exact
+Karnataka,Koppal,Karnataka,Koppal,29,560,543,exact
+Karnataka,Mandya,Karnataka,Mandya,29,573,544,exact
+Karnataka,Mysore,Karnataka,Mysuru,29,577,545,manual
+Karnataka,Raichur,Karnataka,Raichur,29,559,546,exact
+Karnataka,Ramanagara,Karnataka,Ramanagara,29,584,631,exact
+Karnataka,Shimoga,Karnataka,Shivamogga,29,568,547,fuzzy
+Karnataka,Tumkur,Karnataka,Tumakuru,29,571,548,fuzzy
+Karnataka,Udupi,Karnataka,Udupi,29,569,549,exact
+Karnataka,Uttar Kannad,Karnataka,Uttara Kannada,29,563,550,fuzzy
+Karnataka,Yadgir,Karnataka,Yadgir,29,580,635,exact
+Kerala,Alappuzha,Kerala,Alappuzha,32,598,554,exact
+Kerala,Ernakulam,Kerala,Ernakulam,32,595,555,exact
+Kerala,Idukki,Kerala,Idukki,32,596,556,exact
+Kerala,Kannur,Kerala,Kannur,32,589,557,exact
+Kerala,Kasaragod,Kerala,Kasaragod,32,588,558,exact
+Kerala,Kollam,Kerala,Kollam,32,600,559,exact
+Kerala,Kottayam,Kerala,Kottayam,32,597,560,exact
+Kerala,Kozhikode,Kerala,Kozhikode,32,591,561,exact
+Kerala,Malappuram,Kerala,Malappuram,32,592,562,exact
+Kerala,Palakkad,Kerala,Palakkad,32,593,563,exact
+Kerala,Pathanamthitta,Kerala,Pathanamthitta,32,599,564,exact
+Kerala,Thiruvananthapuram,Kerala,Thiruvananthapuram,32,601,565,exact
+Kerala,Thrissur,Kerala,Thrissur,32,594,566,exact
+Kerala,Wayanad,Kerala,Wayanad,32,590,567,exact
+Madhya Pradesh,Agar Malwa,Madhya Pradesh,Agar Malwa,23,724,667,exact
+Madhya Pradesh,Alirajpur,Madhya Pradesh,Alirajpur,23,465,639,exact
+Madhya Pradesh,Anuppur,Madhya Pradesh,Anuppur,23,461,390,exact
+Madhya Pradesh,Ashoknagar,Madhya Pradesh,Ashoknagar,23,459,391,exact
+Madhya Pradesh,Balaghat,Madhya Pradesh,Balaghat,23,457,392,exact
+Madhya Pradesh,Barwani,Madhya Pradesh,Barwani,23,441,393,exact
+Madhya Pradesh,Betul,Madhya Pradesh,Betul,23,447,394,exact
+Madhya Pradesh,Bhind,Madhya Pradesh,Bhind,23,420,395,exact
+Madhya Pradesh,Bhopal,Madhya Pradesh,Bhopal,23,444,396,exact
+Madhya Pradesh,Burhanpur,Madhya Pradesh,Burhanpur,23,467,397,exact
+Madhya Pradesh,Chhatarpur,Madhya Pradesh,Chhatarpur,23,425,398,exact
+Madhya Pradesh,Chhindwara,Madhya Pradesh,Chhindwara,23,455,399,exact
+Madhya Pradesh,Damoh,Madhya Pradesh,Damoh,23,428,400,exact
+Madhya Pradesh,Datia,Madhya Pradesh,Datia,23,422,401,exact
+Madhya Pradesh,Dewas,Madhya Pradesh,Dewas,23,437,402,exact
+Madhya Pradesh,Dhar,Madhya Pradesh,Dhar,23,438,403,exact
+Madhya Pradesh,Dindori,Madhya Pradesh,Dindori,23,453,404,exact
+Madhya Pradesh,Guna,Madhya Pradesh,Guna,23,458,406,exact
+Madhya Pradesh,Gwalior,Madhya Pradesh,Gwalior,23,421,407,exact
+Madhya Pradesh,Harda,Madhya Pradesh,Harda,23,448,408,exact
+Madhya Pradesh,Hoshangabad,Madhya Pradesh,Hoshangabad,23,449,409,exact
+Madhya Pradesh,Indore,Madhya Pradesh,Indore,23,439,410,exact
+Madhya Pradesh,Jabalpur,Madhya Pradesh,Jabalpur,23,451,411,exact
+Madhya Pradesh,Jhabua,Madhya Pradesh,Jhabua,23,464,412,exact
+Madhya Pradesh,Katni,Madhya Pradesh,Katni,23,450,413,exact
+Madhya Pradesh,Khandwa,Madhya Pradesh,East Nimar,23,466,405,manual
+Madhya Pradesh,Khargone,Madhya Pradesh,West Nimar,23,440,414,manual
+Madhya Pradesh,Mandla,Madhya Pradesh,Mandla,23,454,415,exact
+Madhya Pradesh,Mandsaur,Madhya Pradesh,Mandsaur,23,433,416,exact
+Madhya Pradesh,Morena,Madhya Pradesh,Morena,23,419,417,exact
+Madhya Pradesh,Narsinghpur,Madhya Pradesh,Narsimhapur,23,452,418,fuzzy
+Madhya Pradesh,Neemuch,Madhya Pradesh,Neemuch,23,432,419,exact
+Madhya Pradesh,Panna,Madhya Pradesh,Panna,23,426,420,exact
+Madhya Pradesh,Raisen,Madhya Pradesh,Raisen,23,446,421,exact
+Madhya Pradesh,Rajgarh,Madhya Pradesh,Rajgarh,23,442,422,exact
+Madhya Pradesh,Ratlam,Madhya Pradesh,Ratlam,23,434,423,exact
+Madhya Pradesh,Rewa,Madhya Pradesh,Rewa,23,430,424,exact
+Madhya Pradesh,Sagar,Madhya Pradesh,Sagar,23,427,425,exact
+Madhya Pradesh,Satna,Madhya Pradesh,Satna,23,429,426,exact
+Madhya Pradesh,Sehore,Madhya Pradesh,Sehore,23,445,427,exact
+Madhya Pradesh,Seoni,Madhya Pradesh,Seoni,23,456,428,exact
+Madhya Pradesh,Shahdol,Madhya Pradesh,Shahdol,23,460,429,exact
+Madhya Pradesh,Shajapur,Madhya Pradesh,Shajapur,23,436,430,exact
+Madhya Pradesh,Sheopur,Madhya Pradesh,Sheopur,23,418,431,exact
+Madhya Pradesh,Shivpuri,Madhya Pradesh,Shivpuri,23,423,432,exact
+Madhya Pradesh,Sidhi,Madhya Pradesh,Sidhi,23,462,433,exact
+Madhya Pradesh,Singrauli,Madhya Pradesh,Singrauli,23,463,638,exact
+Madhya Pradesh,Tikamgarh,Madhya Pradesh,Tikamgarh,23,424,434,exact
+Madhya Pradesh,Ujjain,Madhya Pradesh,Ujjain,23,435,435,exact
+Madhya Pradesh,Umaria,Madhya Pradesh,Umaria,23,431,436,exact
+Madhya Pradesh,Vidisha,Madhya Pradesh,Vidisha,23,443,437,exact
+Maharashtra,Ahmednagar,Maharashtra,Ahmadnagar,27,522,466,fuzzy
+Maharashtra,Akola,Maharashtra,Akola,27,501,467,exact
+Maharashtra,Amravati,Maharashtra,Amravati,27,503,468,exact
+Maharashtra,Aurangabad,Maharashtra,Aurangabad,27,515,469,exact
+Maharashtra,Beed,Maharashtra,Bid,27,523,470,manual
+Maharashtra,Bhandara,Maharashtra,Bhandara,27,506,471,exact
+Maharashtra,Buldhana,Maharashtra,Buldana,27,500,472,fuzzy
+Maharashtra,Chandrapur,Maharashtra,Chandrapur,27,509,473,exact
+Maharashtra,Dhule,Maharashtra,Dhule,27,498,474,exact
+Maharashtra,Gadchiroli,Maharashtra,Gadchiroli,27,508,475,exact
+Maharashtra,Gondia,Maharashtra,Gondiya,27,507,476,fuzzy
+Maharashtra,Hingoli,Maharashtra,Hingoli,27,512,477,exact
+Maharashtra,Jalgaon,Maharashtra,Jalgaon,27,499,478,exact
+Maharashtra,Jalna,Maharashtra,Jalna,27,514,479,exact
+Maharashtra,Kolhapur,Maharashtra,Kolhapur,27,530,480,exact
+Maharashtra,Latur,Maharashtra,Latur,27,524,481,exact
+Maharashtra,Mumbai,Maharashtra,Mumbai,27,519,482,exact
+Maharashtra,Nagpur,Maharashtra,Nagpur,27,505,484,exact
+Maharashtra,Nanded,Maharashtra,Nanded,27,511,485,exact
+Maharashtra,Nandurbar,Maharashtra,Nandurbar,27,497,486,exact
+Maharashtra,Nashik,Maharashtra,Nashik,27,516,487,exact
+Maharashtra,Osmanabad,Maharashtra,Osmanabad,27,525,488,exact
+Maharashtra,Palghar,Maharashtra,Palghar,27,732,665,exact
+Maharashtra,Parbhani,Maharashtra,Parbhani,27,513,489,exact
+Maharashtra,Pune,Maharashtra,Pune,27,521,490,exact
+Maharashtra,Raigad,Maharashtra,Raigarh,27,520,491,manual
+Maharashtra,Ratnagiri,Maharashtra,Ratnagiri,27,528,492,exact
+Maharashtra,Sangli,Maharashtra,Sangli,27,531,493,exact
+Maharashtra,Satara,Maharashtra,Satara,27,527,494,exact
+Maharashtra,Sindhudurg,Maharashtra,Sindhudurg,27,529,495,exact
+Maharashtra,Solapur,Maharashtra,Solapur,27,526,496,exact
+Maharashtra,Thane,Maharashtra,Thane,27,517,497,exact
+Maharashtra,Wardha,Maharashtra,Wardha,27,504,498,exact
+Maharashtra,Washim,Maharashtra,Washim,27,502,499,exact
+Maharashtra,Yavatmal,Maharashtra,Yavatmal,27,510,500,exact
+Manipur,Bishnupur,Manipur,Bishnupur,14,275,252,exact
+Manipur,Chandel,Manipur,Chandel,14,280,253,exact
+Manipur,Churachandpur,Manipur,Churachandpur,14,274,254,exact
+Manipur,Imphal East,Manipur,Imphal East,14,278,255,exact
+Manipur,Imphal West,Manipur,Imphal West,14,277,256,exact
+Manipur,Senapati,Manipur,Senapati,14,272,257,exact
+Manipur,Tamenglong,Manipur,Tamenglong,14,273,258,exact
+Manipur,Thoubal,Manipur,Thoubal,14,276,259,exact
+Manipur,Ukhrul,Manipur,Ukhrul,14,279,260,exact
+Meghalaya,East Garo Hills,Meghalaya,East Garo Hills,17,294,273,exact
+Meghalaya,East Jaintia Hills,Meghalaya,East Jaintia Hills,17,714,657,exact
+Meghalaya,East Khasi Hills,Meghalaya,East Khasi Hills,17,298,274,exact
+Meghalaya,North Garo Hills,Meghalaya,North Garo Hills,17,712,656,exact
+Meghalaya,Ri Bhoi,Meghalaya,Ribhoi,17,297,276,exact
+Meghalaya,South Garo Hills,Meghalaya,South Garo Hills,17,295,277,exact
+Meghalaya,South West Garo Hills,Meghalaya,South West Garo Hills,17,711,663,exact
+Meghalaya,South West Khasi Hills,Meghalaya,South West Khasi Hills,17,713,658,exact
+Meghalaya,West Garo Hills,Meghalaya,West Garo Hills,17,293,278,exact
+Meghalaya,West Jaintia Hills,Meghalaya,West Jaintia Hills,17,299,275,exact
+Meghalaya,West Khasi Hills,Meghalaya,West Khasi Hills,17,296,279,exact
+Mizoram,Aizawl,Mizoram,Aizawl,15,283,261,exact
+Mizoram,Champhai,Mizoram,Champhai,15,284,262,exact
+Mizoram,Kolasib,Mizoram,Kolasib,15,282,263,exact
+Mizoram,Lawngtlai,Mizoram,Lawngtlai,15,287,264,exact
+Mizoram,Lunglei,Mizoram,Lunglei,15,286,265,exact
+Mizoram,Mamit,Mizoram,Mamit,15,281,266,exact
+Mizoram,Saiha,Mizoram,Saiha,15,288,267,exact
+Mizoram,Serchhip,Mizoram,Serchhip,15,285,268,exact
+Nagaland,Dimapur,Nagaland,Dimapur,13,265,244,exact
+Nagaland,Kiphire,Nagaland,Kiphire,13,269,614,exact
+Nagaland,Kohima,Nagaland,Kohima,13,270,245,exact
+Nagaland,Longleng,Nagaland,Longleng,13,268,615,exact
+Nagaland,Mokokchung,Nagaland,Mokokchung,13,262,246,exact
+Nagaland,Mon,Nagaland,Mon,13,261,247,exact
+Nagaland,Peren,Nagaland,Peren,13,271,613,exact
+Nagaland,Phek,Nagaland,Phek,13,266,248,exact
+Nagaland,Tuensang,Nagaland,Tuensang,13,267,249,exact
+Nagaland,Wokha,Nagaland,Wokha,13,264,250,exact
+Nagaland,Zunheboto,Nagaland,Zunheboto,13,263,251,exact
+Odisha,Anugul,Odisha,Anugul,21,384,344,exact
+Odisha,Balangir,Odisha,Balangir,21,393,345,exact
+Odisha,Baleshwar,Odisha,Baleshwar,21,377,346,exact
+Odisha,Bargarh,Odisha,Bargarh,21,370,347,exact
+Odisha,Bhadrak,Odisha,Bhadrak,21,378,348,exact
+Odisha,Boudh,Odisha,Baudh,21,391,349,fuzzy
+Odisha,Cuttack,Odisha,Cuttack,21,381,350,exact
+Odisha,Deogarh,Odisha,Debagarh,21,373,351,fuzzy
+Odisha,Dhenkanal,Odisha,Dhenkanal,21,383,352,exact
+Odisha,Gajapati,Odisha,Gajapati,21,389,353,exact
+Odisha,Ganjam,Odisha,Ganjam,21,388,354,exact
+Odisha,Jagatsinghapur,Odisha,Jagatsinghapur,21,380,355,exact
+Odisha,Jajapur,Odisha,Jajapur,21,382,356,exact
+Odisha,Jharsuguda,Odisha,Jharsuguda,21,371,357,exact
+Odisha,Kalahandi,Odisha,Kalahandi,21,395,358,exact
+Odisha,Kandhamal,Odisha,Kandhamal,21,390,359,exact
+Odisha,Kendrapara,Odisha,Kendrapara,21,379,360,exact
+Odisha,Kendujhar,Odisha,Kendujhar,21,375,361,exact
+Odisha,Khordha,Odisha,Khordha,21,386,362,exact
+Odisha,Koraput,Odisha,Koraput,21,398,363,exact
+Odisha,Malkangiri,Odisha,Malkangiri,21,399,364,exact
+Odisha,Mayurbhanj,Odisha,Mayurbhanj,21,376,365,exact
+Odisha,Nabarangpur,Odisha,Nabarangapur,21,397,366,fuzzy
+Odisha,Nayagarh,Odisha,Nayagarh,21,385,367,exact
+Odisha,Nuapada,Odisha,Nuapada,21,394,368,exact
+Odisha,Puri,Odisha,Puri,21,387,369,exact
+Odisha,Rayagada,Odisha,Rayagada,21,396,370,exact
+Odisha,Sambalpur,Odisha,Sambalpur,21,372,371,exact
+Odisha,Sonepur,Odisha,Subarnapur,21,392,372,manual
+Odisha,Sundargarh,Odisha,Sundargarh,21,374,373,exact
+Puducherry,Karaikal,Puducherry,Karaikal,34,637,598,exact
+Puducherry,Mahe,Puducherry,Mahe,34,636,599,exact
+Puducherry,Pondicherry,Puducherry,Puducherry,34,635,600,fuzzy
+Puducherry,Yanam,Puducherry,Yanam,34,634,601,exact
+Punjab,Amritsar,Punjab,Amritsar,3,49,27,exact
+Punjab,Barnala,Punjab,Barnala,3,54,605,exact
+Punjab,Bathinda,Punjab,Bathinda,3,46,28,exact
+Punjab,Faridkot,Punjab,Faridkot,3,45,29,exact
+Punjab,Fatehgarh Sahib,Punjab,Fatehgarh Sahib,3,40,30,exact
+Punjab,Fazilka,Punjab,Fazilka,3,701,651,exact
+Punjab,Firozepur,Punjab,Firozpur,3,43,31,fuzzy
+Punjab,Gurdaspur,Punjab,Gurdaspur,3,35,32,exact
+Punjab,Hoshiarpur,Punjab,Hoshiarpur,3,38,33,exact
+Punjab,Jalandhar,Punjab,Jalandhar,3,37,34,exact
+Punjab,Kapurthala,Punjab,Kapurthala,3,36,35,exact
+Punjab,Ludhiana,Punjab,Ludhiana,3,41,36,exact
+Punjab,Mansa,Punjab,Mansa,3,47,37,exact
+Punjab,Moga,Punjab,Moga,3,42,38,exact
+Punjab,Muktsar,Punjab,Sri Muktsar Sahib,3,44,39,manual
+Punjab,Nawanshahr,Punjab,Shahid Bhagat Singh Nagar,3,39,40,manual
+Punjab,Pathankot,Punjab,Pathankot,3,773,662,exact
+Punjab,Patiala,Punjab,Patiala,3,48,41,exact
+Punjab,Rupnagar,Punjab,Rupnagar,3,51,42,exact
+Punjab,S.A.S Nagar,Punjab,Sahibzada Ajit Singh Nag*,3,52,608,manual
+Punjab,Sangrur,Punjab,Sangrur,3,53,43,exact
+Punjab,Tarn Taran,Punjab,Tarn Taran,3,50,609,exact
+Rajasthan,Ajmer,Rajasthan,Ajmer,8,119,86,exact
+Rajasthan,Alwar,Rajasthan,Alwar,8,104,87,exact
+Rajasthan,Banswara,Rajasthan,Banswara,8,125,88,exact
+Rajasthan,Baran,Rajasthan,Baran,8,128,89,exact
+Rajasthan,Barmer,Rajasthan,Barmer,8,115,90,exact
+Rajasthan,Bharatpur,Rajasthan,Bharatpur,8,105,91,exact
+Rajasthan,Bhilwara,Rajasthan,Bhilwara,8,122,92,exact
+Rajasthan,Bikaner,Rajasthan,Bikaner,8,101,93,exact
+Rajasthan,Bundi,Rajasthan,Bundi,8,121,94,exact
+Rajasthan,Chittorgarh,Rajasthan,Chittaurgarh,8,126,95,fuzzy
+Rajasthan,Churu,Rajasthan,Churu,8,102,96,exact
+Rajasthan,Dausa,Rajasthan,Dausa,8,109,97,exact
+Rajasthan,Dholpur,Rajasthan,Dhaulpur,8,106,98,fuzzy
+Rajasthan,Dungarpur,Rajasthan,Dungarpur,8,124,99,exact
+Rajasthan,Ganganagar,Rajasthan,Ganganagar,8,99,100,exact
+Rajasthan,Hanumangarh,Rajasthan,Hanumangarh,8,100,101,exact
+Rajasthan,Jaipur,Rajasthan,Jaipur,8,110,102,exact
+Rajasthan,Jaisalmer,Rajasthan,Jaisalmer,8,114,103,exact
+Rajasthan,Jalore,Rajasthan,Jalor,8,116,104,fuzzy
+Rajasthan,Jhalawar,Rajasthan,Jhalawar,8,129,105,exact
+Rajasthan,Jhunjhunu,Rajasthan,Jhunjhunun,8,103,106,fuzzy
+Rajasthan,Jodhpur,Rajasthan,Jodhpur,8,113,107,exact
+Rajasthan,Karauli,Rajasthan,Karauli,8,107,108,exact
+Rajasthan,Kota,Rajasthan,Kota,8,127,109,exact
+Rajasthan,Nagaur,Rajasthan,Nagaur,8,112,110,exact
+Rajasthan,Pali,Rajasthan,Pali,8,118,111,exact
+Rajasthan,Pratapgarh,Rajasthan,Pratapgarh,8,131,629,exact
+Rajasthan,Rajsamand,Rajasthan,Rajsamand,8,123,112,exact
+Rajasthan,Sawai Madhopur,Rajasthan,Sawai Madhopur,8,108,113,exact
+Rajasthan,Sikar,Rajasthan,Sikar,8,111,114,exact
+Rajasthan,Sirohi,Rajasthan,Sirohi,8,117,115,exact
+Rajasthan,Tonk,Rajasthan,Tonk,8,120,116,exact
+Rajasthan,Udaipur,Rajasthan,Udaipur,8,130,117,exact
+Sikkim,East District,Sikkim,East District,11,244,225,exact
+Sikkim,North District,Sikkim,North District,11,241,226,exact
+Sikkim,South District,Sikkim,South District,11,243,227,exact
+Sikkim,West District,Sikkim,West District,11,242,228,exact
+Tamil Nadu,Ariyalur,Tamil Nadu,Ariyalur,33,616,610,exact
+Tamil Nadu,Coimbatore,Tamil Nadu,Coimbatore,33,632,569,exact
+Tamil Nadu,Cuddalore,Tamil Nadu,Cuddalore,33,617,570,exact
+Tamil Nadu,Dharmapuri,Tamil Nadu,Dharmapuri,33,630,571,exact
+Tamil Nadu,Dindigul,Tamil Nadu,Dindigul,33,612,572,exact
+Tamil Nadu,Erode,Tamil Nadu,Erode,33,610,573,exact
+Tamil Nadu,Kanchipuram,Tamil Nadu,Kancheepuram,33,604,574,fuzzy
+Tamil Nadu,Kanniyakumari,Tamil Nadu,Kanniyakumari,33,629,575,exact
+Tamil Nadu,Karur,Tamil Nadu,Karur,33,613,576,exact
+Tamil Nadu,Krishnagiri,Tamil Nadu,Krishnagiri,33,631,577,exact
+Tamil Nadu,Madurai,Tamil Nadu,Madurai,33,623,578,exact
+Tamil Nadu,Nagapattinam,Tamil Nadu,Nagapattinam,33,618,579,exact
+Tamil Nadu,Namakkal,Tamil Nadu,Namakkal,33,609,580,exact
+Tamil Nadu,Perambalur,Tamil Nadu,Perambalur,33,615,581,exact
+Tamil Nadu,Pudukkottai,Tamil Nadu,Pudukkottai,33,621,582,exact
+Tamil Nadu,Ramanathapuram,Tamil Nadu,Ramanathapuram,33,626,583,exact
+Tamil Nadu,Salem,Tamil Nadu,Salem,33,608,584,exact
+Tamil Nadu,Sivaganga,Tamil Nadu,Sivaganga,33,622,585,exact
+Tamil Nadu,Thanjavur,Tamil Nadu,Thanjavur,33,620,586,exact
+Tamil Nadu,The Nilgiris,Tamil Nadu,The Nilgiris,33,611,587,exact
+Tamil Nadu,Theni,Tamil Nadu,Theni,33,624,588,exact
+Tamil Nadu,Thiruvallur,Tamil Nadu,Thiruvallur,33,602,589,exact
+Tamil Nadu,Thiruvarur,Tamil Nadu,Thiruvarur,33,619,590,exact
+Tamil Nadu,Tiruchirappalli,Tamil Nadu,Tiruchirappalli,33,614,591,exact
+Tamil Nadu,Tirunelveli,Tamil Nadu,Tirunelveli,33,628,592,exact
+Tamil Nadu,Tiruppur,Tamil Nadu,Tiruppur,33,633,634,exact
+Tamil Nadu,Tiruvannamalai,Tamil Nadu,Tiruvannamalai,33,606,593,exact
+Tamil Nadu,Tuticorin,Tamil Nadu,Thoothukkudi,33,627,594,manual
+Tamil Nadu,Vellore,Tamil Nadu,Vellore,33,605,595,exact
+Tamil Nadu,Villupuram,Tamil Nadu,Viluppuram,33,607,596,fuzzy
+Tamil Nadu,Virudhunagar,Tamil Nadu,Virudhunagar,33,625,597,exact
+Telangana,Adilabad,Telangana,Adilabad,36,532,501,exact
+Telangana,Hyderabad,Telangana,Hyderabad,36,536,507,exact
+Telangana,Karimnagar,Telangana,Karimnagar,36,534,508,exact
+Telangana,Khammam,Telangana,Khammam,36,541,509,exact
+Telangana,Mahbubnagar,Telangana,Mahabubnagar,36,538,512,fuzzy
+Telangana,Medak,Telangana,Medak,36,535,513,exact
+Telangana,Nalgonda,Telangana,Nalgonda,36,539,514,exact
+Telangana,Nizamabad,Telangana,Nizamabad,36,533,516,exact
+Telangana,Rangareddi,Telangana,Ranga Reddy,36,537,518,fuzzy
+Telangana,Warangal,Telangana,Warangal Rural,36,749,522,manual
+Tripura,Dhalai,Tripura,Dhalai,16,291,269,exact
+Tripura,Gomati,Tripura,Gomati,16,709,654,exact
+Tripura,Khowai,Tripura,Khowai,16,708,652,exact
+Tripura,North Tripura,Tripura,North Tripura,16,292,270,exact
+Tripura,Sepahijala,Tripura,Sipahijala,16,707,653,fuzzy
+Tripura,South Tripura,Tripura,South Tripura,16,290,271,exact
+Tripura,Unakoti,Tripura,Unokoti,16,710,655,fuzzy
+Tripura,West Tripura,Tripura,West Tripura,16,289,272,exact
+Uttar Pradesh,Agra,Uttar Pradesh,Agra,9,146,118,exact
+Uttar Pradesh,Aligarh,Uttar Pradesh,Aligarh,9,143,119,exact
+Uttar Pradesh,Allahabad,Uttar Pradesh,Prayagraj,9,175,120,manual
+Uttar Pradesh,Ambedkar Nagar,Uttar Pradesh,Ambedkar Nagar,9,178,121,exact
+Uttar Pradesh,Amethi,Uttar Pradesh,Amethi,9,706,640,exact
+Uttar Pradesh,Amroha,Uttar Pradesh,Amroha,9,137,154,exact
+Uttar Pradesh,Auraiya,Uttar Pradesh,Auraiya,9,162,122,exact
+Uttar Pradesh,Azamgarh,Uttar Pradesh,Azamgarh,9,191,123,exact
+Uttar Pradesh,Baghpat,Uttar Pradesh,Baghpat,9,139,124,exact
+Uttar Pradesh,Bahraich,Uttar Pradesh,Bahraich,9,180,125,exact
+Uttar Pradesh,Ballia,Uttar Pradesh,Ballia,9,193,126,exact
+Uttar Pradesh,Balrampur,Uttar Pradesh,Balrampur,9,182,127,exact
+Uttar Pradesh,Banda,Uttar Pradesh,Banda,9,170,128,exact
+Uttar Pradesh,Barabanki,Uttar Pradesh,Bara Banki,9,176,129,exact
+Uttar Pradesh,Bareilly,Uttar Pradesh,Bareilly,9,150,130,exact
+Uttar Pradesh,Basti,Uttar Pradesh,Basti,9,185,131,exact
+Uttar Pradesh,Bijnor,Uttar Pradesh,Bijnor,9,134,132,exact
+Uttar Pradesh,Budaun,Uttar Pradesh,Budaun,9,149,133,exact
+Uttar Pradesh,Bulandshahr,Uttar Pradesh,Bulandshahr,9,142,134,exact
+Uttar Pradesh,Chandauli,Uttar Pradesh,Chandauli,9,196,135,exact
+Uttar Pradesh,Chitrakoot,Uttar Pradesh,Chitrakoot,9,171,136,exact
+Uttar Pradesh,Deoria,Uttar Pradesh,Deoria,9,190,137,exact
+Uttar Pradesh,Etah,Uttar Pradesh,Etah,9,201,138,exact
+Uttar Pradesh,Etawah,Uttar Pradesh,Etawah,9,161,139,exact
+Uttar Pradesh,Faizabad,Uttar Pradesh,Faizabad,9,177,140,exact
+Uttar Pradesh,Farrukhabad,Uttar Pradesh,Farrukhabad,9,159,141,exact
+Uttar Pradesh,Fatehpur,Uttar Pradesh,Fatehpur,9,172,142,exact
+Uttar Pradesh,Firozabad,Uttar Pradesh,Firozabad,9,147,143,exact
+Uttar Pradesh,Gautam Buddha Nagar,Uttar Pradesh,Gautam Buddha Nagar,9,141,144,exact
+Uttar Pradesh,Ghaziabad,Uttar Pradesh,Ghaziabad,9,140,145,exact
+Uttar Pradesh,Ghazipur,Uttar Pradesh,Ghazipur,9,195,146,exact
+Uttar Pradesh,Gonda,Uttar Pradesh,Gonda,9,183,147,exact
+Uttar Pradesh,Gorakhpur,Uttar Pradesh,Gorakhpur,9,188,148,exact
+Uttar Pradesh,Hamirpur,Uttar Pradesh,Hamirpur,9,168,149,exact
+Uttar Pradesh,Hapur,Uttar Pradesh,Hapur,9,705,661,exact
+Uttar Pradesh,Hardoi,Uttar Pradesh,Hardoi,9,155,150,exact
+Uttar Pradesh,Hathras,Uttar Pradesh,Hathras,9,144,163,exact
+Uttar Pradesh,Jalaun,Uttar Pradesh,Jalaun,9,165,151,exact
+Uttar Pradesh,Jaunpur,Uttar Pradesh,Jaunpur,9,194,152,exact
+Uttar Pradesh,Jhansi,Uttar Pradesh,Jhansi,9,166,153,exact
+Uttar Pradesh,Kannauj,Uttar Pradesh,Kannauj,9,160,155,exact
+Uttar Pradesh,Kanpur Dehat,Uttar Pradesh,Kanpur Dehat,9,163,156,exact
+Uttar Pradesh,Kanpur Nagar,Uttar Pradesh,Kanpur Nagar,9,164,157,exact
+Uttar Pradesh,Kasganj,Uttar Pradesh,Kasganj,9,202,633,exact
+Uttar Pradesh,Kaushambi,Uttar Pradesh,Kaushambi,9,174,158,exact
+Uttar Pradesh,Kheri,Uttar Pradesh,Kheri,9,153,159,exact
+Uttar Pradesh,Kushi Nagar,Uttar Pradesh,Kushinagar,9,189,160,exact
+Uttar Pradesh,Lalitpur,Uttar Pradesh,Lalitpur,9,167,161,exact
+Uttar Pradesh,Lucknow,Uttar Pradesh,Lucknow,9,157,162,exact
+Uttar Pradesh,Maharajganj,Uttar Pradesh,Mahrajganj,9,187,164,fuzzy
+Uttar Pradesh,Mahoba,Uttar Pradesh,Mahoba,9,169,165,exact
+Uttar Pradesh,Mainpuri,Uttar Pradesh,Mainpuri,9,148,166,exact
+Uttar Pradesh,Mathura,Uttar Pradesh,Mathura,9,145,167,exact
+Uttar Pradesh,Mau,Uttar Pradesh,Mau,9,192,168,exact
+Uttar Pradesh,Meerut,Uttar Pradesh,Meerut,9,138,169,exact
+Uttar Pradesh,Mirzapur,Uttar Pradesh,Mirzapur,9,199,170,exact
+Uttar Pradesh,Moradabad,Uttar Pradesh,Moradabad,9,135,171,exact
+Uttar Pradesh,Muzaffarnagar,Uttar Pradesh,Muzaffarnagar,9,133,172,exact
+Uttar Pradesh,Pilibhit,Uttar Pradesh,Pilibhit,9,151,173,exact
+Uttar Pradesh,Pratapgarh,Uttar Pradesh,Pratapgarh,9,173,174,exact
+Uttar Pradesh,Rae Bareli,Uttar Pradesh,Rae Bareli,9,158,175,exact
+Uttar Pradesh,Rampur,Uttar Pradesh,Rampur,9,136,176,exact
+Uttar Pradesh,Saharanpur,Uttar Pradesh,Saharanpur,9,132,177,exact
+Uttar Pradesh,Sambhal,Uttar Pradesh,Sambhal,9,754,659,exact
+Uttar Pradesh,Sant Kabeer Nagar,Uttar Pradesh,Sant Kabir Nagar,9,186,178,fuzzy
+Uttar Pradesh,Sant Ravidas Nagar,Uttar Pradesh,Bhadohi,9,198,179,manual
+Uttar Pradesh,Shahjahanpur,Uttar Pradesh,Shahjahanpur,9,152,180,exact
+Uttar Pradesh,Shamli,Uttar Pradesh,Shamli,9,704,660,exact
+Uttar Pradesh,Shravasti,Uttar Pradesh,Shrawasti,9,181,181,fuzzy
+Uttar Pradesh,Siddharth Nagar,Uttar Pradesh,Siddharthnagar,9,184,182,exact
+Uttar Pradesh,Sitapur,Uttar Pradesh,Sitapur,9,154,183,exact
+Uttar Pradesh,Sonbhadra,Uttar Pradesh,Sonbhadra,9,200,184,exact
+Uttar Pradesh,Sultanpur,Uttar Pradesh,Sultanpur,9,179,185,exact
+Uttar Pradesh,Unnao,Uttar Pradesh,Unnao,9,156,186,exact
+Uttar Pradesh,Varanasi,Uttar Pradesh,Varanasi,9,197,187,exact
+Uttarakhand,Almora,Uttarakhand,Almora,5,64,45,exact
+Uttarakhand,Bageshwar,Uttarakhand,Bageshwar,5,63,46,exact
+Uttarakhand,Chamoli,Uttarakhand,Chamoli,5,57,47,exact
+Uttarakhand,Champawat,Uttarakhand,Champawat,5,65,48,exact
+Uttarakhand,Dehradun,Uttarakhand,Dehradun,5,60,49,exact
+Uttarakhand,Haridwar,Uttarakhand,Hardwar,5,68,50,fuzzy
+Uttarakhand,Nainital,Uttarakhand,Nainital,5,66,51,exact
+Uttarakhand,Pauri Garhwal,Uttarakhand,Garhwal,5,61,52,manual
+Uttarakhand,Pithoragarh,Uttarakhand,Pithoragarh,5,62,53,exact
+Uttarakhand,Rudra Prayag,Uttarakhand,Rudraprayag,5,58,54,exact
+Uttarakhand,Tehri Garhwal,Uttarakhand,Tehri Garhwal,5,59,55,exact
+Uttarakhand,Udam Singh Nagar,Uttarakhand,Udham Singh Nagar,5,67,56,fuzzy
+Uttarakhand,Uttar Kashi,Uttarakhand,Uttarkashi,5,56,57,exact
+West Bengal,24 Paraganas North,West Bengal,North Twenty Four Pargan*,19,337,303,manual
+West Bengal,24 Paraganas South,West Bengal,South Twenty Four Pargan*,19,343,304,manual
+West Bengal,Bankura,West Bengal,Bankura,19,339,305,exact
+West Bengal,Bardhaman,West Bengal,Purba Bardhaman,19,335,306,manual
+West Bengal,Birbhum,West Bengal,Birbhum,19,334,307,exact
+West Bengal,Coochbehar,West Bengal,Cooch Behar,19,329,308,exact
+West Bengal,Darjeeling,West Bengal,Darjiling,19,327,309,fuzzy
+West Bengal,Dinajpur Dakshin,West Bengal,Dakshin Dinajpur,19,331,310,manual
+West Bengal,Dinajpur Uttar,West Bengal,Uttar Dinajpur,19,330,311,manual
+West Bengal,Hooghly,West Bengal,Hooghly,19,338,312,exact
+West Bengal,Howrah,West Bengal,Howrah,19,341,313,exact
+West Bengal,Jalpaiguri,West Bengal,Jalpaiguri,19,328,314,exact
+West Bengal,Maldah,West Bengal,Maldah,19,332,316,exact
+West Bengal,Medinipur East,West Bengal,Purba Medinipur,19,345,317,manual
+West Bengal,Medinipur West,West Bengal,Medinipur West,19,344,318,exact
+West Bengal,Murshidabad,West Bengal,Murshidabad,19,333,319,exact
+West Bengal,Nadia,West Bengal,Nadia,19,336,320,exact
+West Bengal,Purulia,West Bengal,Puruliya,19,340,321,fuzzy

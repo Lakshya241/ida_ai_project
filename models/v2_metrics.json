@@ -1,0 +1,102 @@
+{
+  "module1_fused_yield_and_conformal": {
+    "rows_total": 326999,
+    "train_rows": 228899,
+    "test_rows": 98100,
+    "baseline_unfused_rf_r2": 0.5182,
+    "fused_hgb_r2": 0.5927,
+    "fused_hgb_mae": 1.2484,
+    "fused_hgb_rmse": 9.6014,
+    "fused_et_rl_r2": 0.5206,
+    "fused_et_rl_batch_r2s": [
+      0.1293,
+      0.6346,
+      0.9084,
+      0.6703,
+      0.3751
+    ],
+    "fused_blend_r2": 0.5892,
+    "fused_blend_mae": 1.014,
+    "conformal_90_target_coverage": 0.9,
+    "conformal_90_observed_coverage": 0.9008,
+    "conformal_q_hat_adjustment": 0.0077,
+    "conformal_median_interval_width_t_ha": 1.058
+  },
+  "module2_multi_objective_rl_bandit": {
+    "total_district_season_envs": 2071,
+    "train_envs_70pct": 1449,
+    "test_envs_30pct": 622,
+    "historical_crop_mean_net_utility_inr_ha": 21473.26,
+    "rl_bandit_mean_net_utility_inr_ha": 58096.63,
+    "oracle_upper_bound_inr_ha": 74830.74,
+    "utility_gain_over_historical_pct": 170.55,
+    "mean_water_intensity_historical": 0.6145,
+    "mean_water_intensity_rl": 0.4731,
+    "water_overdraft_reduction_pct": 23.02
+  },
+  "module3_crop_rotation_mdp": {
+    "states": 27,
+    "actions": 6,
+    "discount_gamma": 0.92,
+    "optimal_policy_stressed_soil_water": [
+      "Kharif: Millet_DroughtSafe",
+      "Rabi: Pulse_NitrogenFixer",
+      "Summer: Pulse_NitrogenFixer"
+    ],
+    "value_function_mean": 652765.05
+  },
+  "module4_concept_drift_monitor": {
+    "chronological_drift_timeline": [
+      {
+        "year": 2010,
+        "rl_top1_acc": 0.767,
+        "rl_top3_acc": 0.9561,
+        "static_baseline_acc": 0.755,
+        "rl_gain_pp": 1.2,
+        "mean_annual_rainfall_mm": 1333.7
+      },
+      {
+        "year": 2011,
+        "rl_top1_acc": 0.774,
+        "rl_top3_acc": 0.9377,
+        "static_baseline_acc": 0.755,
+        "rl_gain_pp": 1.9,
+        "mean_annual_rainfall_mm": 1207.0
+      },
+      {
+        "year": 2012,
+        "rl_top1_acc": 0.7806,
+        "rl_top3_acc": 0.954,
+        "static_baseline_acc": 0.755,
+        "rl_gain_pp": 2.56,
+        "mean_annual_rainfall_mm": 1183.9
+      },
+      {
+        "year": 2013,
+        "rl_top1_acc": 0.7537,
+        "rl_top3_acc": 0.9227,
+        "static_baseline_acc": 0.755,
+        "rl_gain_pp": -0.13,
+        "mean_annual_rainfall_mm": 1363.9
+      },
+      {
+        "year": 2014,
+        "rl_top1_acc": 0.7349,
+        "rl_top3_acc": 0.9208,
+        "static_baseline_acc": 0.755,
+        "rl_gain_pp": -2.01,
+        "mean_annual_rainfall_mm": 1162.5
+      },
+      {
+        "year": 2015,
+        "rl_top1_acc": 0.7526,
+        "rl_top3_acc": 0.9794,
+        "static_baseline_acc": 0.755,
+        "rl_gain_pp": -0.24,
+        "mean_annual_rainfall_mm": 1186.4
+      }
+    ],
+    "drift_exploration_trigger_pct_deficit": -20.0
+  },
+  "elapsed_seconds": 232.7
+}
