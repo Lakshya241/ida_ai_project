@@ -9,7 +9,7 @@
     type="image/svg+xml"
     href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23d9ebdd'/%3E%3Cpath d='M16 7c5 4 7 9 4 15-5-1-8-5-9-11 2 2 4 3 5 3-1-3-1-5 0-7z' fill='%232b6144'/%3E%3C/svg%3E"
   />
-  <link rel="stylesheet" href="/css/styles.css?v=4" />
+  <link rel="stylesheet" href="/css/styles.css?v=6" />
 </head>
 <body>
   <canvas id="bg-3d-canvas" aria-hidden="true"></canvas>
@@ -25,12 +25,15 @@
       <span>AgriGuide</span>
     </a>
     <nav class="nav-links" aria-label="Primary">
-      <a href="#ch-2">Soil check</a>
-      <a href="#ch-3">Water &amp; rain</a>
-      <a href="#ch-4">Rotations</a>
-      <button type="button" class="nav-btn open-chat-btn">Ask advisor</button>
+      <a href="#ch-2" data-i18n="nav.soil">Soil check</a>
+      <a href="#ch-3" data-i18n="nav.water">Water &amp; rain</a>
+      <a href="#ch-4" data-i18n="nav.rotations">Rotations</a>
+      <button type="button" class="nav-btn open-chat-btn" data-i18n="nav.advisor">Ask advisor</button>
     </nav>
-    <a href="/dashboard" class="btn-primary">Open farm dashboard</a>
+    <div class="topbar-actions">
+      <select id="lang-select" class="lang-select" aria-label="Language"></select>
+      <a href="/dashboard" class="btn-primary" data-i18n="nav.open_dash">Open farm dashboard</a>
+    </div>
   </header>
 
   <aside class="scroll-rail" aria-label="Page sections">
@@ -46,28 +49,28 @@
       <section id="ch-1" class="story-chapter in-view">
         <div class="chapter-container">
           <div class="chapter-card">
-            <span class="kicker">District crop planning</span>
-            <h1 class="hero-title">Plan your next crop using soil, water, and real profit numbers.</h1>
-            <p class="chapter-copy">
+            <span class="kicker" data-i18n="ch1.kicker">District crop planning</span>
+            <h1 class="hero-title" data-i18n="ch1.title">Plan your next crop using soil, water, and real profit numbers.</h1>
+            <p class="chapter-copy" data-i18n="ch1.copy">
               Enter your district and soil test readings to compare yields, expected income, groundwater strain,
               and seasonal risk before buying seed or fertilizer.
             </p>
             <div class="cta-row">
-              <a href="/dashboard" class="btn-primary">Open farm dashboard</a>
-              <button type="button" class="btn-ghost open-chat-btn">Open advisor chat</button>
+              <a href="/dashboard" class="btn-primary" data-i18n="ch1.cta_dash">Open farm dashboard</a>
+              <button type="button" class="btn-ghost open-chat-btn" data-i18n="ch1.cta_chat">Open advisor chat</button>
             </div>
             <div class="stat-strip">
               <div class="stat-item">
-                <strong>907</strong>
-                <span>Districts covered</span>
+                <strong data-i18n="ch1.stat1_val">907</strong>
+                <span data-i18n="ch1.stat1_lbl">Districts covered</span>
               </div>
               <div class="stat-item">
-                <strong>22 crops</strong>
-                <span>Compared side by side</span>
+                <strong data-i18n="ch1.stat2_val">22 crops</strong>
+                <span data-i18n="ch1.stat2_lbl">Compared side by side</span>
               </div>
               <div class="stat-item">
-                <strong>90% band</strong>
-                <span>Yield range shown</span>
+                <strong data-i18n="ch1.stat3_val">90% band</strong>
+                <span data-i18n="ch1.stat3_lbl">Yield range shown</span>
               </div>
             </div>
           </div>
@@ -79,19 +82,19 @@
       <section id="ch-2" class="story-chapter">
         <div class="chapter-container align-right">
           <div class="chapter-card">
-            <span class="kicker amber">Soil health check</span>
-            <h2 class="chapter-title">Spot nutrient gaps before you spend on fertilizer.</h2>
-            <p class="chapter-copy">
+            <span class="kicker amber" data-i18n="ch2.kicker">Soil health check</span>
+            <h2 class="chapter-title" data-i18n="ch2.title">Spot nutrient gaps before you spend on fertilizer.</h2>
+            <p class="chapter-copy" data-i18n="ch2.copy">
               See which soil readings push each crop up or down, review regional shortages across your district,
               and check approximate NPK and pH correction costs for alternative crops.
             </p>
             <ul class="chapter-list">
-              <li>Regional zinc, boron, sulphur, iron, and organic carbon alerts</li>
-              <li>Plain breakdown of how N, P, K, pH, and rain shift suitability</li>
-              <li>Treatment cost estimates before committing to inputs</li>
+              <li data-i18n="ch2.li1">Regional zinc, boron, sulphur, iron, and organic carbon alerts</li>
+              <li data-i18n="ch2.li2">Plain breakdown of how N, P, K, pH, and rain shift suitability</li>
+              <li data-i18n="ch2.li3">Treatment cost estimates before committing to inputs</li>
             </ul>
             <div class="cta-row">
-              <a href="/dashboard" class="btn-primary">Check my soil</a>
+              <a href="/dashboard" class="btn-primary" data-i18n="ch2.cta">Check my soil</a>
             </div>
           </div>
         </div>
@@ -101,14 +104,14 @@
       <section id="ch-3" class="story-chapter">
         <div class="chapter-container">
           <div class="chapter-card">
-            <span class="kicker slate">Water &amp; monsoon risk</span>
-            <h2 class="chapter-title">Factor in borewell depth and dry spells early.</h2>
-            <p class="chapter-copy">
+            <span class="kicker slate" data-i18n="ch3.kicker">Water &amp; monsoon risk</span>
+            <h2 class="chapter-title" data-i18n="ch3.title">Factor in borewell depth and dry spells early.</h2>
+            <p class="chapter-copy" data-i18n="ch3.copy">
               AgriGuide pulls district groundwater levels, root-zone soil wetness, and monsoon departure so
               water-heavy crops are penalized realistically in stressed areas.
             </p>
             <div class="cta-row">
-              <a href="/dashboard?preset=ludhiana" class="btn-primary">Try Ludhiana stress example</a>
+              <a href="/dashboard?preset=ludhiana" class="btn-primary" data-i18n="ch3.cta">Try Ludhiana stress example</a>
             </div>
           </div>
           <div></div>
@@ -119,16 +122,16 @@
       <section id="ch-4" class="story-chapter">
         <div class="chapter-container align-right">
           <div class="chapter-card">
-            <span class="kicker">Rotation &amp; acreage</span>
-            <h2 class="chapter-title">Rotate across three seasons and spread risk across plots.</h2>
-            <p class="chapter-copy">
+            <span class="kicker" data-i18n="ch4.kicker">Rotation &amp; acreage</span>
+            <h2 class="chapter-title" data-i18n="ch4.title">Rotate across three seasons and spread risk across plots.</h2>
+            <p class="chapter-copy" data-i18n="ch4.copy">
               Get a suggested Kharif–Rabi–Summer rotation that protects soil nitrogen and see a simple acreage
               split so one bad rain year does not wipe out the whole farm.
             </p>
             <div class="cta-row">
-              <a href="/dashboard" class="btn-primary">Open planner</a>
-              <a href="/dashboard?preset=mandya" class="btn-ghost">Mandya preset</a>
-              <a href="/dashboard?preset=nashik" class="btn-ghost">Nashik preset</a>
+              <a href="/dashboard" class="btn-primary" data-i18n="ch4.cta">Open planner</a>
+              <a href="/dashboard?preset=mandya" class="btn-ghost" data-i18n="ch4.mandya">Mandya preset</a>
+              <a href="/dashboard?preset=nashik" class="btn-ghost" data-i18n="ch4.nashik">Nashik preset</a>
             </div>
           </div>
         </div>
@@ -136,44 +139,46 @@
     </div>
 
     <footer class="site-footer">
-      <span>AgriGuide — District crop planning across India</span>
-      <span><a href="/dashboard">Farm dashboard</a> &nbsp;·&nbsp; <a href="#ch-1">Back to top</a></span>
+      <span data-i18n="footer.brand">AgriGuide — District crop planning across India</span>
+      <span><a href="/dashboard" data-i18n="footer.dash">Farm dashboard</a> &nbsp;·&nbsp; <a href="#ch-1" data-i18n="footer.top">Back to top</a></span>
     </footer>
   </main>
 
   <!-- Floating advisor -->
   <button type="button" id="chat-fab" class="chat-fab">
-    <span>Ask advisor</span>
+    <span data-i18n="chat.fab">Ask advisor</span>
   </button>
 
   <aside id="chat-drawer" class="chat-drawer" aria-label="Farm advisor chat">
     <div class="chat-header">
-      <strong style="font-size:0.93rem; color:#1a241d;">Agronomy advisor</strong>
-      <button type="button" id="chat-close" class="preset-pill" style="padding:4px 9px; font-size:0.74rem;">Close</button>
+      <strong style="font-size:0.93rem; color:#1a241d;" data-i18n="chat.title">Agronomy advisor</strong>
+      <button type="button" id="chat-close" class="preset-pill" style="padding:4px 9px; font-size:0.74rem;" data-i18n="chat.close">Close</button>
     </div>
 
     <div id="chat-messages" class="chat-messages">
-      <div class="msg bot">
+      <div class="msg bot" data-i18n="chat.welcome_home">
         Hi — open the farm dashboard for crop profit rankings, or ask any question here about soil, fertilizers, pests, irrigation, or local prices.
       </div>
     </div>
 
     <div class="chat-chips">
-      <button type="button" class="chip-q">Best drought-resilient Kharif crops?</button>
-      <button type="button" class="chip-q">Fix low soil nitrogen naturally</button>
-      <button type="button" class="chip-q">Control stem borer in paddy</button>
+      <button type="button" class="chip-q" data-i18n="chat.chip_h1">Best drought-resilient Kharif crops?</button>
+      <button type="button" class="chip-q" data-i18n="chat.chip_h2">Fix low soil nitrogen naturally</button>
+      <button type="button" class="chip-q" data-i18n="chat.chip_h3">Control stem borer in paddy</button>
     </div>
 
     <div class="chat-input-row">
-      <input type="text" id="chat-input" placeholder="Ask about crops, soil, or pests..." />
-      <button type="button" id="chat-send" class="btn-primary" style="padding:8px 14px;">Send</button>
+      <input type="text" id="chat-input" data-i18n-placeholder="chat.placeholder" placeholder="Ask about crops, soil, or pests..." />
+      <button type="button" id="chat-send" class="btn-primary" style="padding:8px 14px;" data-i18n="chat.send">Send</button>
     </div>
   </aside>
 
   <script type="module">
-    import { initAgri3DScene } from './js/scene3d.js?v=3';
-    import { initChatbot } from './js/chatbot.js?v=5';
+    import { initI18n } from './js/i18n.js?v=6';
+    import { initAgri3DScene } from './js/scene3d.js?v=6';
+    import { initChatbot } from './js/chatbot.js?v=6';
 
+    initI18n();
     initAgri3DScene();
     initChatbot();
   </script>

@@ -1,3 +1,5 @@
+import { t } from './i18n.js?v=6';
+
 const STATE = {
   lastResult: null,
   lastInput: null,
@@ -240,7 +242,7 @@ function renderResults(data, inputPayload) {
 async function runAnalysis() {
   const btn = document.getElementById('btn-analyze');
   btn.disabled = true;
-  btn.textContent = 'Analyzing your farm...';
+  btn.textContent = t('dash.analyzing');
   try {
     const payload = readFormPayload();
     const res = await fetchJson('/api/predict', {
@@ -253,7 +255,7 @@ async function runAnalysis() {
     document.getElementById('summary-verdict').textContent = 'Could not load crop suggestions right now. Please try again.';
   } finally {
     btn.disabled = false;
-    btn.textContent = 'Analyze My Farm & Recommend Crops';
+    btn.textContent = t('dash.analyze');
   }
 }
 

@@ -1,3 +1,5 @@
+import { getLang, t } from './i18n.js?v=6';
+
 const CHAT_HISTORY = [];
 
 function formatChatText(raw) {
@@ -33,7 +35,7 @@ async function sendChatMessage(overrideText = null) {
   const box = document.getElementById('chat-messages');
   const pending = document.createElement('div');
   pending.className = 'msg bot';
-  pending.textContent = 'Thinking...';
+  pending.textContent = t('chat.thinking');
   box?.appendChild(pending);
   if (box) box.scrollTop = box.scrollHeight;
   sendBtn.disabled = true;
@@ -46,6 +48,7 @@ async function sendChatMessage(overrideText = null) {
         message: text,
         history: CHAT_HISTORY,
         farm_context: window.__AGRIGUIDE_CONTEXT__ || null,
+        language: getLang(),
       }),
     });
     const data = await resp.json();
@@ -60,7 +63,7 @@ async function sendChatMessage(overrideText = null) {
     }
   } catch {
     pending.remove();
-    appendMessage('bot', "Sorry, I couldn't reply right now. Please try again in a moment.");
+    appendMessage('bot', t('chat.err'));
   } finally {
     sendBtn.disabled = false;
   }

@@ -9,7 +9,7 @@
     type="image/svg+xml"
     href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23d9ebdd'/%3E%3Cpath d='M16 7c5 4 7 9 4 15-5-1-8-5-9-11 2 2 4 3 5 3-1-3-1-5 0-7z' fill='%232b6144'/%3E%3C/svg%3E"
   />
-  <link rel="stylesheet" href="/css/styles.css?v=4" />
+  <link rel="stylesheet" href="/css/styles.css?v=6" />
 </head>
 <body>
   <canvas id="bg-3d-canvas" aria-hidden="true"></canvas>
@@ -25,18 +25,21 @@
       <span>AgriGuide</span>
     </a>
     <nav class="nav-links" aria-label="Dashboard navigation">
-      <a href="/">Overview</a>
-      <button type="button" class="nav-btn open-chat-btn">Ask advisor</button>
+      <a href="/" data-i18n="nav.overview">Overview</a>
+      <button type="button" class="nav-btn open-chat-btn" data-i18n="nav.advisor">Ask advisor</button>
     </nav>
-    <a href="/" class="btn-ghost">&larr; Back to landing</a>
+    <div class="topbar-actions">
+      <select id="lang-select" class="lang-select" aria-label="Language"></select>
+      <a href="/" class="btn-ghost" data-i18n="nav.back_landing">&larr; Back to landing</a>
+    </div>
   </header>
 
   <main class="page-shell dashboard-page-main">
     <section id="dashboard" class="dashboard-container">
       <div class="section-header">
         <div>
-          <h1 class="chapter-title" style="margin-bottom:4px;">Farm planner</h1>
-          <p class="sub-text" style="font-size:0.93rem;">
+          <h1 class="chapter-title" style="margin-bottom:4px;" data-i18n="dash.title">Farm planner</h1>
+          <p class="sub-text" style="font-size:0.93rem;" data-i18n="dash.subtitle">
             Pick your district, adjust soil test values if you have them, and compare expected returns against water risk.
           </p>
         </div>
@@ -50,22 +53,22 @@
       <div class="workspace-grid">
         <!-- Input Form -->
         <div class="glass-panel form-panel">
-          <h3>Location &amp; plot</h3>
+          <h3 data-i18n="dash.sec_loc">Location &amp; plot</h3>
 
           <div class="field-row-2 field-group">
             <div>
-              <label for="in-state">State</label>
+              <label for="in-state" data-i18n="dash.state">State</label>
               <select id="in-state"></select>
             </div>
             <div>
-              <label for="in-district">District</label>
+              <label for="in-district" data-i18n="dash.district">District</label>
               <select id="in-district"></select>
             </div>
           </div>
 
           <div class="field-row-2 field-group">
             <div>
-              <label for="in-season">Season</label>
+              <label for="in-season" data-i18n="dash.season">Season</label>
               <select id="in-season">
                 <option value="Kharif" selected>Kharif</option>
                 <option value="Rabi">Rabi</option>
@@ -73,73 +76,73 @@
               </select>
             </div>
             <div>
-              <label for="in-area">Area (ha)</label>
+              <label for="in-area" data-i18n="dash.area">Area (ha)</label>
               <input type="number" id="in-area" min="0.2" max="500" step="0.1" value="2.5" />
             </div>
           </div>
 
           <div class="field-group" style="display:flex; align-items:center; gap:8px;">
             <input type="checkbox" id="chk-autofill" checked style="width:15px; height:15px; accent-color:#2b6144;" />
-            <label for="chk-autofill" style="margin:0; cursor:pointer; font-weight:400;">Auto-fill local pH &amp; weather</label>
+            <label for="chk-autofill" style="margin:0; cursor:pointer; font-weight:400;" data-i18n="dash.autofill">Auto-fill local pH &amp; weather</label>
           </div>
 
           <div class="divider"></div>
-          <h3>Soil &amp; weather</h3>
+          <h3 data-i18n="dash.sec_soil">Soil &amp; weather</h3>
 
           <div class="field-group">
-            <label for="in-n">Nitrogen (N kg/ha) <span class="val-badge" id="val-n">85</span></label>
+            <label for="in-n"><span data-i18n="dash.n">Nitrogen (N kg/ha)</span> <span class="val-badge" id="val-n">85</span></label>
             <input type="range" id="in-n" min="0" max="150" step="1" value="85" />
           </div>
 
           <div class="field-group">
-            <label for="in-p">Phosphorus (P kg/ha) <span class="val-badge" id="val-p">42</span></label>
+            <label for="in-p"><span data-i18n="dash.p">Phosphorus (P kg/ha)</span> <span class="val-badge" id="val-p">42</span></label>
             <input type="range" id="in-p" min="5" max="145" step="1" value="42" />
           </div>
 
           <div class="field-group">
-            <label for="in-k">Potassium (K kg/ha) <span class="val-badge" id="val-k">43</span></label>
+            <label for="in-k"><span data-i18n="dash.k">Potassium (K kg/ha)</span> <span class="val-badge" id="val-k">43</span></label>
             <input type="range" id="in-k" min="5" max="205" step="1" value="43" />
           </div>
 
           <div class="field-group">
-            <label for="in-ph">Soil pH <span class="val-badge" id="val-ph">6.6</span></label>
+            <label for="in-ph"><span data-i18n="dash.ph">Soil pH</span> <span class="val-badge" id="val-ph">6.6</span></label>
             <input type="range" id="in-ph" min="3.5" max="9.5" step="0.1" value="6.6" />
           </div>
 
           <div class="field-group">
-            <label for="in-temp">Avg temperature <span class="val-badge" id="val-temp">24.5°C</span></label>
+            <label for="in-temp"><span data-i18n="dash.temp">Avg temperature</span> <span class="val-badge" id="val-temp">24.5°C</span></label>
             <input type="range" id="in-temp" min="8" max="45" step="0.5" value="24.5" />
           </div>
 
           <div class="field-group">
-            <label for="in-hum">Relative humidity <span class="val-badge" id="val-hum">80%</span></label>
+            <label for="in-hum"><span data-i18n="dash.hum">Relative humidity</span> <span class="val-badge" id="val-hum">80%</span></label>
             <input type="range" id="in-hum" min="15" max="100" step="1" value="80" />
           </div>
 
           <div class="field-group">
-            <label for="in-rain">Seasonal rainfall <span class="val-badge" id="val-rain">210 mm</span></label>
+            <label for="in-rain"><span data-i18n="dash.rain">Seasonal rainfall</span> <span class="val-badge" id="val-rain">210 mm</span></label>
             <input type="range" id="in-rain" min="10" max="500" step="5" value="210" />
           </div>
 
           <div class="divider"></div>
-          <h3>Your priorities</h3>
+          <h3 data-i18n="dash.sec_prio">Your priorities</h3>
 
           <div class="field-group">
-            <label for="in-water-w">Water conservation <span class="val-badge" id="val-water-w">1.0</span></label>
+            <label for="in-water-w"><span data-i18n="dash.water_w">Water conservation</span> <span class="val-badge" id="val-water-w">1.0</span></label>
             <input type="range" id="in-water-w" min="0" max="2" step="0.1" value="1.0" />
           </div>
 
           <div class="field-group">
-            <label for="in-risk-w">Drought caution <span class="val-badge" id="val-risk-w">1.0</span></label>
+            <label for="in-risk-w"><span data-i18n="dash.risk_w">Drought caution</span> <span class="val-badge" id="val-risk-w">1.0</span></label>
             <input type="range" id="in-risk-w" min="0" max="2" step="0.1" value="1.0" />
           </div>
 
           <div class="field-group">
-            <label for="in-port-w">Diversification <span class="val-badge" id="val-port-w">0.5</span></label>
+            <label for="in-port-w"><span data-i18n="dash.port_w">Diversification</span> <span class="val-badge" id="val-port-w">0.5</span></label>
             <input type="range" id="in-port-w" min="0" max="1" step="0.1" value="0.5" />
           </div>
 
-          <button type="button" id="btn-analyze" class="btn-primary" style="width:100%; margin-top:8px;">
+          <button type="button" id="btn-analyze" class="btn-primary" style="width:100%; margin-top:8px;" data-i18n="dash.analyze">
             Analyze My Farm &amp; Recommend Crops
           </button>
         </div>
@@ -156,22 +159,22 @@
 
           <div class="kpi-grid">
             <div class="kpi-card">
-              <div class="kpi-label">Top crop</div>
+              <div class="kpi-label" data-i18n="kpi.top">Top crop</div>
               <div class="kpi-value" id="kpi-top-crop">--</div>
               <div class="kpi-sub" id="kpi-top-net">--</div>
             </div>
             <div class="kpi-card">
-              <div class="kpi-label">Expected harvest</div>
+              <div class="kpi-label" data-i18n="kpi.harvest">Expected harvest</div>
               <div class="kpi-value" id="kpi-harvest">--</div>
               <div class="kpi-sub" id="kpi-range">--</div>
             </div>
             <div class="kpi-card">
-              <div class="kpi-label">Water &amp; monsoon</div>
+              <div class="kpi-label" data-i18n="kpi.water">Water &amp; monsoon</div>
               <div class="kpi-value" id="kpi-water">--</div>
               <div class="kpi-sub" id="kpi-monsoon">--</div>
             </div>
             <div class="kpi-card">
-              <div class="kpi-label">3-season net</div>
+              <div class="kpi-label" data-i18n="kpi.rot">3-season net</div>
               <div class="kpi-value" id="kpi-rot-profit">--</div>
               <div class="kpi-sub" id="kpi-rot-sub">--</div>
             </div>
@@ -179,30 +182,30 @@
 
           <div class="glass-panel">
             <div class="tabs-bar" role="tablist">
-              <button type="button" class="tab-btn active" data-tab="tab-ranking">Crop choices</button>
-              <button type="button" class="tab-btn" data-tab="tab-drivers">What drives this</button>
-              <button type="button" class="tab-btn" data-tab="tab-doctor">Soil check</button>
-              <button type="button" class="tab-btn" data-tab="tab-stress">Dry-spell test</button>
-              <button type="button" class="tab-btn" data-tab="tab-rotation">Rotation &amp; split</button>
-              <button type="button" class="tab-btn" data-tab="tab-feedback">Log harvest</button>
+              <button type="button" class="tab-btn active" data-tab="tab-ranking" data-i18n="tab.ranking">Crop choices</button>
+              <button type="button" class="tab-btn" data-tab="tab-drivers" data-i18n="tab.drivers">What drives this</button>
+              <button type="button" class="tab-btn" data-tab="tab-doctor" data-i18n="tab.doctor">Soil check</button>
+              <button type="button" class="tab-btn" data-tab="tab-stress" data-i18n="tab.stress">Dry-spell test</button>
+              <button type="button" class="tab-btn" data-tab="tab-rotation" data-i18n="tab.rotation">Rotation &amp; split</button>
+              <button type="button" class="tab-btn" data-tab="tab-feedback" data-i18n="tab.feedback">Log harvest</button>
             </div>
 
             <div style="margin-top:18px;">
               <!-- Tab 1 -->
               <div id="tab-ranking" class="tab-pane active">
-                <h4 style="margin-bottom:10px;">Top soil &amp; weather matches</h4>
+                <h4 style="margin-bottom:10px;" data-i18n="t1.matches">Top soil &amp; weather matches</h4>
                 <div id="soil-matches-box" style="margin-bottom:20px;"></div>
-                <h4 style="margin-bottom:10px;">Expected profit &amp; yield ranking</h4>
+                <h4 style="margin-bottom:10px;" data-i18n="t1.ranking">Expected profit &amp; yield ranking</h4>
                 <div class="table-wrap">
                   <table class="client-table">
                     <thead>
                       <tr>
-                        <th>Crop</th>
-                        <th>Yield (90% range)</th>
-                        <th>Support price</th>
-                        <th>Gross revenue</th>
-                        <th>Water / risk</th>
-                        <th>Net return</th>
+                        <th data-i18n="t1.col_crop">Crop</th>
+                        <th data-i18n="t1.col_yield">Yield (90% range)</th>
+                        <th data-i18n="t1.col_msp">Support price</th>
+                        <th data-i18n="t1.col_rev">Gross revenue</th>
+                        <th data-i18n="t1.col_pen">Water / risk</th>
+                        <th data-i18n="t1.col_net">Net return</th>
                       </tr>
                     </thead>
                     <tbody id="ranking-tbody"></tbody>
@@ -218,17 +221,17 @@
 
               <!-- Tab 3 -->
               <div id="tab-doctor" class="tab-pane">
-                <h4 style="margin-bottom:10px;">Regional soil shortages</h4>
+                <h4 style="margin-bottom:10px;" data-i18n="t3.alerts">Regional soil shortages</h4>
                 <div id="doctor-alerts" class="cards-3" style="margin-bottom:20px;"></div>
-                <h4 style="margin-bottom:10px;">NPK &amp; pH adjustments for alternate crops</h4>
+                <h4 style="margin-bottom:10px;" data-i18n="t3.presc">NPK &amp; pH adjustments for alternate crops</h4>
                 <div class="table-wrap">
                   <table class="client-table">
                     <thead>
                       <tr>
-                        <th>Target crop</th>
-                        <th>Adjustment</th>
-                        <th>Est. cost</th>
-                        <th>New match</th>
+                        <th data-i18n="t3.col_crop">Target crop</th>
+                        <th data-i18n="t3.col_adj">Adjustment</th>
+                        <th data-i18n="t3.col_cost">Est. cost</th>
+                        <th data-i18n="t3.col_match">New match</th>
                       </tr>
                     </thead>
                     <tbody id="doctor-prescriptions"></tbody>
@@ -238,8 +241,8 @@
 
               <!-- Tab 4 -->
               <div id="tab-stress" class="tab-pane">
-                <h4 style="margin-bottom:8px;">Rainfall &amp; heat stress scenarios</h4>
-                <p class="sub-text" style="margin-bottom:14px;">
+                <h4 style="margin-bottom:8px;" data-i18n="t4.title">Rainfall &amp; heat stress scenarios</h4>
+                <p class="sub-text" style="margin-bottom:14px;" data-i18n="t4.desc">
                   Estimated harvest retained if rainfall drops mid-season without supplemental irrigation.
                 </p>
                 <div id="stress-cards" class="cards-3"></div>
@@ -247,9 +250,9 @@
 
               <!-- Tab 5 -->
               <div id="tab-rotation" class="tab-pane">
-                <h4 style="margin-bottom:10px;">Suggested 3-season rotation</h4>
+                <h4 style="margin-bottom:10px;" data-i18n="t5.rot">Suggested 3-season rotation</h4>
                 <div id="rotation-cards" class="cards-3" style="margin-bottom:20px;"></div>
-                <h4 style="margin-bottom:8px;">Recommended acreage split</h4>
+                <h4 style="margin-bottom:8px;" data-i18n="t5.split">Recommended acreage split</h4>
                 <div id="portfolio-bar" class="portfolio-bar"></div>
                 <p id="portfolio-summary" class="sub-text-body" style="margin-bottom:14px;"></p>
                 <div id="portfolio-cards" class="cards-3"></div>
@@ -257,18 +260,19 @@
 
               <!-- Tab 6 -->
               <div id="tab-feedback" class="tab-pane">
-                <h4 style="margin-bottom:6px;">Log what actually worked</h4>
-                <p class="sub-text" style="margin-bottom:14px;">
+                <h4 style="margin-bottom:6px;" data-i18n="t6.title">Log what actually worked</h4>
+                <p class="sub-text" style="margin-bottom:14px;" data-i18n="t6.desc">
                   Record the crop you harvested under these field conditions so future suggestions adapt over time.
                 </p>
                 <div style="display:flex; gap:10px; flex-wrap:wrap; align-items:center;">
                   <input
                     type="text"
                     id="fb-crop"
+                    data-i18n-placeholder="t6.ph"
                     placeholder="e.g. rice, wheat, maize, chickpea"
                     style="max-width:260px;"
                   />
-                  <button type="button" id="btn-feedback" class="btn-primary">Save harvest result</button>
+                  <button type="button" id="btn-feedback" class="btn-primary" data-i18n="t6.save">Save harvest result</button>
                 </div>
                 <p id="fb-status" style="margin-top:10px; font-size:0.86rem; font-weight:500;"></p>
               </div>
@@ -281,38 +285,40 @@
 
   <!-- Floating advisor -->
   <button type="button" id="chat-fab" class="chat-fab">
-    <span>Ask advisor</span>
+    <span data-i18n="chat.fab">Ask advisor</span>
   </button>
 
   <aside id="chat-drawer" class="chat-drawer" aria-label="Farm advisor chat">
     <div class="chat-header">
-      <strong style="font-size:0.93rem; color:#1a241d;">Agronomy advisor</strong>
-      <button type="button" id="chat-close" class="preset-pill" style="padding:4px 9px; font-size:0.74rem;">Close</button>
+      <strong style="font-size:0.93rem; color:#1a241d;" data-i18n="chat.title">Agronomy advisor</strong>
+      <button type="button" id="chat-close" class="preset-pill" style="padding:4px 9px; font-size:0.74rem;" data-i18n="chat.close">Close</button>
     </div>
 
     <div id="chat-messages" class="chat-messages">
-      <div class="msg bot">
+      <div class="msg bot" data-i18n="chat.welcome_dash">
         Hi — I can read your current inputs and results from this page. Ask about your top crop, fertilizer gaps, pests, irrigation, or local prices.
       </div>
     </div>
 
     <div class="chat-chips">
-      <button type="button" class="chip-q">Explain my top recommended crop</button>
-      <button type="button" class="chip-q">Fix low soil nitrogen naturally</button>
-      <button type="button" class="chip-q">Best drought-safe crop backup</button>
+      <button type="button" class="chip-q" data-i18n="chat.chip_d1">Explain my top recommended crop</button>
+      <button type="button" class="chip-q" data-i18n="chat.chip_d2">Fix low soil nitrogen naturally</button>
+      <button type="button" class="chip-q" data-i18n="chat.chip_d3">Best drought-safe crop backup</button>
     </div>
 
     <div class="chat-input-row">
-      <input type="text" id="chat-input" placeholder="Ask about your field or crops..." />
-      <button type="button" id="chat-send" class="btn-primary" style="padding:8px 14px;">Send</button>
+      <input type="text" id="chat-input" data-i18n-placeholder="chat.placeholder" placeholder="Ask about your field or crops..." />
+      <button type="button" id="chat-send" class="btn-primary" style="padding:8px 14px;" data-i18n="chat.send">Send</button>
     </div>
   </aside>
 
   <script type="module">
-    import { initAgri3DScene } from './js/scene3d.js?v=3';
-    import { initDashboard } from './js/dashboard.js?v=3';
-    import { initChatbot } from './js/chatbot.js?v=5';
+    import { initI18n } from './js/i18n.js?v=6';
+    import { initAgri3DScene } from './js/scene3d.js?v=6';
+    import { initDashboard } from './js/dashboard.js?v=6';
+    import { initChatbot } from './js/chatbot.js?v=6';
 
+    initI18n();
     initAgri3DScene();
     initDashboard();
     initChatbot();
