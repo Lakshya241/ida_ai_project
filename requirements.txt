@@ -1,0 +1,12 @@
+fastapi==0.159.1
+uvicorn==0.54.0
+pydantic==2.14.1
+httpx==0.28.1
+python-dotenv==1.1.1
+python-multipart==0.0.32
+google-genai==1.65.0
+numpy==2.5.2
+pandas==2.2.2
+scipy==1.16.0
+scikit-learn==1.5.0
+joblib==1.5.1

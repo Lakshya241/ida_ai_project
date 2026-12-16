@@ -1,0 +1,12 @@
+.git/
+.env
+.env.*
+.agents/
+__pycache__/
+*.pyc
+raw data/
+clean data/
+experiment/
+experiment.zip
+frontend/node_modules/
+models/india_production_rl_bundle.joblib
